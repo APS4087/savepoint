@@ -1,3 +1,5 @@
 dist/
 .savepoint-build-*/
 .DS_Store
+artifacts/verify-savepoint/
+.cursor/skills/verify-savepoint/node_modules/
