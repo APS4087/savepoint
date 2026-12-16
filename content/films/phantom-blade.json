@@ -1,0 +1,22 @@
+{
+  "source": "https://store.steampowered.com/app/4115450/",
+  "credit": "S-GAME Studio / S-GAME Publishing",
+  "captureLayout": "wide-pair",
+  "scenes": [
+    {
+      "alt": "Pale light falls over a sword-bearing silhouette at the foot of a stone stairway.",
+      "position": "48% 49%",
+      "portrait": "48% 50%"
+    },
+    {
+      "alt": "A woman raises one hand against a warm sky as the camera circles her.",
+      "position": "57% 47%",
+      "portrait": "65% 48%"
+    },
+    {
+      "alt": "Two fighters exchange sweeping sword strikes in a courtyard lined with fire.",
+      "position": "50% 53%",
+      "portrait": "48% 53%"
+    }
+  ]
+}

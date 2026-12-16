@@ -1,0 +1,22 @@
+{
+  "source": "https://www.playstation.com/en-us/games/sekiro-shadows-die-twice/",
+  "credit": "FromSoftware / Activision",
+  "scenes": [
+    {
+      "alt": "Seen from behind, Wolf approaches stone steps and a burning brazier beneath the towers of Ashina Castle.",
+      "position": "50% 50%",
+      "portrait": "52% 48%",
+      "source": "https://store.playstation.com/en-us/product/UP0002-CUSA12047_00-SEKIROGAME000001/"
+    },
+    {
+      "alt": "A huge white serpent eases its head past a rocky ledge above a snow-covered ravine.",
+      "position": "50% 50%",
+      "portrait": "55% 52%"
+    },
+    {
+      "alt": "Lady Butterfly raises her hand as golden sparks whirl around her beneath burning timbers.",
+      "position": "50% 50%",
+      "portrait": "51% 50%"
+    }
+  ]
+}

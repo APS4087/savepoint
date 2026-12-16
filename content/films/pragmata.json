@@ -1,0 +1,22 @@
+{
+  "source": "https://www.playstation.com/en-us/games/pragmata/",
+  "credit": "Capcom",
+  "captureBackdrop": "hero",
+  "scenes": [
+    {
+      "alt": "Hugh and Diana walk across the lunar surface toward a lit tower, with Earth above the horizon.",
+      "position": "49% 48%",
+      "portrait": "29% 50%"
+    },
+    {
+      "alt": "The camera tracks along a blue-lit cylinder inside the lunar facility.",
+      "position": "52% 50%",
+      "portrait": "53% 50%"
+    },
+    {
+      "alt": "Diana lowers her head as the sunset catches her hair.",
+      "position": "66% 45%",
+      "portrait": "61% 50%"
+    }
+  ]
+}

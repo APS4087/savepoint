@@ -1,0 +1,79 @@
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url(fonts/barlow-condensed.woff2) format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+html { scrollbar-gutter: auto; scroll-padding-top: 0; }
+body {
+  --shelf-edge: clamp(1.35rem,3.2vw,4.5rem);
+  --top-edge: max(clamp(1.15rem,3.75svh,3.75rem), env(safe-area-inset-top));
+  --bottom-edge: max(clamp(1.5rem,4.5svh,4rem), env(safe-area-inset-bottom));
+  --paper: #f3f2ed;
+  --ink: #1d1d1a;
+  --spring: cubic-bezier(.19,.88,.25,1);
+  background-color: var(--paper);
+  isolation: isolate;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url(grain.png) repeat;
+  mix-blend-mode: multiply;
+  opacity: .38;
+  pointer-events: none;
+}
+.sound-toggle { top: var(--top-edge); }
+button { background: transparent; border: none; padding: 0; cursor: pointer; }
+a, button { -webkit-tap-highlight-color: transparent; }
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-group(root) { animation-duration: .42s; }
+  ::view-transition-group(tickets) {
+    animation-duration: .7s;
+    animation-timing-function: cubic-bezier(.55,0,.12,1);
+  }
+  ::view-transition-old(tickets), ::view-transition-new(tickets) { height: 100%; }
+}
+@media (max-height: 500px) {
+  body { --top-edge: .45rem; --bottom-edge: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Shared print geometry on both sides of the entrance. */
+.print-defs { position: absolute; }
+.passes {
+  position: relative;
+  display: block;
+  width: calc(1.14 * var(--unit));
+  aspect-ratio: 660/308;
+  color: #272116;
+  view-transition-name: tickets;
+  filter: drop-shadow(3px 11px 8px #41240529) drop-shadow(4px 16px 16px #52300d1a);
+}
+.pass {
+  display: block;
+  position: absolute;
+  inset: 0;
+  filter: drop-shadow(0 1px 1px #29190e66) drop-shadow(1px 4px 3px #29190e33);
+}
+.pass svg { display: block; width: 100%; }
+.mint {
+  --stock: #72b9b4;
+  --pose: translate(-3%,-18%) rotate(-16deg);
+  --picked: translate(-6%,-29%) rotate(-22deg);
+}
+.coral {
+  --stock: #f57550;
+  --pose: translate(0,-3%) rotate(-4deg);
+  --picked: translate(0,-10%) rotate(-5deg);
+}
+.gold {
+  --stock: #ffb734;
+  --pose: translate(1.5%,14%) rotate(8deg);
+  --picked: translate(4%,11%) rotate(12deg);
+}
+.pass { transform: var(--pose); }

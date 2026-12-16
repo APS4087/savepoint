@@ -1,0 +1,115 @@
+html.journal-ready {
+  scrollbar-gutter: auto;
+  scrollbar-width: none;
+}
+html.journal-ready::-webkit-scrollbar {
+  display: none;
+}
+html.passage-running {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+[hidden] {
+  display: none !important;
+}
+#shelf-main.shelf-parked {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* The destination itself is the transition layer. Removing this positioning
+   places the same photograph back in the reading flow at the same bounds. */
+.ch-main:is(.passage-cover, .passage-return) {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  isolation: isolate;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  pointer-events: none;
+}
+.ch-main.passage-cover {
+  overflow: clip;
+  background: transparent;
+}
+.ch-main.passage-return {
+  overflow: hidden;
+  overflow-anchor: none;
+  overscroll-behavior: none;
+  will-change: clip-path;
+  scrollbar-width: none;
+}
+.ch-main.passage-return::-webkit-scrollbar {
+  display: none;
+}
+.passage-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ch-paper, #eeefed);
+  opacity: var(--passage-paper, 0);
+}
+.ch-main.passage-pending {
+  visibility: hidden;
+}
+.ch-main.passage-cover .ch-cover::after {
+  display: none;
+}
+.ch-main.passage-cover :is(.ch-hud, .ch-sheet) {
+  position: relative;
+  top: auto;
+}
+.ch-main.passage-cover .ch-sheet + .ch-sheet {
+  display: none;
+}
+.passage-cover .ch-world {
+  will-change: clip-path, transform;
+}
+.passage-cover .ch-hud,
+.passage-return :is(.ch-topline, .ch-hud) {
+  opacity: clamp(0, calc(var(--passage-type, 0) * 2 - 1), 1);
+}
+.passage-return .ch-caption {
+  opacity: var(--passage-type, 1);
+}
+.passage-return :is(.ch-capture-caption, .ch-contact-heading, .ch-contact-caption) {
+  opacity: calc(var(--capture-legend, 1) * var(--passage-type, 1));
+}
+.passage-cover .ch-caption,
+.passage-cover > :not(.ch-cover) {
+  opacity: var(--passage-type, 0);
+}
+.passage-cover .ch-caption {
+  transform: translate3d(0, var(--caption-shift, 0px), 0);
+}
+.passage-running [data-shelf-ink] {
+  opacity: var(--shelf-print, 1);
+}
+.passage-running .shelf-stage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  background: var(--stock);
+  opacity: var(--shelf-wash, 0);
+}
+.passage-running .object-cursor {
+  visibility: hidden;
+}
+.passage-seam {
+  position: fixed;
+  left: 50%;
+  top: 0;
+  z-index: 13;
+  transform-origin: center;
+  height: 2px;
+  background: #363839;
+  pointer-events: none;
+  will-change: transform, opacity;
+}

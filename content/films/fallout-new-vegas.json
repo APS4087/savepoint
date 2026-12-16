@@ -1,0 +1,30 @@
+{
+  "source": "https://store.steampowered.com/app/22380/Fallout_New_Vegas/",
+  "credit": "Bethesda Softworks / Obsidian Entertainment",
+  "scenes": [
+    {
+      "alt": "An eyebot floats down a sun-bleached Mojave highway past a faded roadside sign.",
+      "position": "47% 50%",
+      "portrait": "45% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/22380/1201167942/4f0d3268fde83e09d4b80e152ab16b30236ce547/1761162024/hls_264_0_video.m3u8",
+      "start": 24.18,
+      "end": 30.61
+    },
+    {
+      "alt": "Novac’s giant dinosaur gives way to gleaming cars and a casino marquee in the Mojave.",
+      "position": "50% 50%",
+      "portrait": "50% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/22380/1201167942/4f0d3268fde83e09d4b80e152ab16b30236ce547/1761162024/hls_264_0_video.m3u8",
+      "start": 59.65,
+      "end": 63.03
+    },
+    {
+      "alt": "The Lucky 38 lights the night sky above the Strip before the view moves to the casino floor.",
+      "position": "54% 50%",
+      "portrait": "54% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/22380/1201167942/4f0d3268fde83e09d4b80e152ab16b30236ce547/1761162024/hls_264_0_video.m3u8",
+      "start": 67.78,
+      "end": 72.96
+    }
+  ]
+}

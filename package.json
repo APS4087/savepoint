@@ -1,0 +1,10 @@
+{
+  "name": "savepoint-game-journal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "predev": "npm run build",
+    "dev": "node scripts/serve.mjs"
+  }
+}

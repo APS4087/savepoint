@@ -1,0 +1,21 @@
+{
+  "source": "https://store.steampowered.com/app/2050650/",
+  "credit": "Capcom",
+  "scenes": [
+    {
+      "alt": "Leon raises his pistol as villagers crowd into a dim, cluttered room.",
+      "position": "50% 49%",
+      "portrait": "40% 50%"
+    },
+    {
+      "alt": "Ashley Graham lifts her eyes and speaks, her orange scarf lit from the side.",
+      "position": "52% 42%",
+      "portrait": "52% 43%"
+    },
+    {
+      "alt": "Luis turns a pistol in his hand as the camera looks up from below.",
+      "position": "50% 45%",
+      "portrait": "53% 47%"
+    }
+  ]
+}

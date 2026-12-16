@@ -1,0 +1,24 @@
+{
+  "source": "https://store.steampowered.com/app/2215430/",
+  "credit": "Sucker Punch Productions / PlayStation",
+  "scenes": [
+    {
+      "alt": "Wind moves through purple flowers beside a forest path and a wooden torii gate.",
+      "position": "50% 50%",
+      "portrait": "50% 50%",
+      "source": "https://www.playstation.com/en-us/editorial/ghost-of-tsushima-beginners-guide/"
+    },
+    {
+      "alt": "Two archers stand behind a wooden railing as a blast flares against the walls of a fortress.",
+      "position": "46% 49%",
+      "portrait": "13% 50%",
+      "source": "https://store.steampowered.com/app/2215430/"
+    },
+    {
+      "alt": "Jin lifts his armored mask into place and opens his eyes.",
+      "position": "53% 47%",
+      "portrait": "55% 48%",
+      "source": "https://store.steampowered.com/app/2215430/"
+    }
+  ]
+}

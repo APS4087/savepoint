@@ -1,0 +1,232 @@
+{
+  "tsushima": {
+    "credit": "Sucker Punch Productions / PlayStation",
+    "source": "https://store.steampowered.com/app/2215430/",
+    "alts": {
+      "1": "A red-armored fighter meets a swordsman in a snow-covered courtyard beneath a blue sky.",
+      "2": "A lone rider looks across a yellow forest toward a column of smoke rising on the horizon.",
+      "hero": "Low sunlight falls across stone lanterns and a carpet of leaves beneath a red maple."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_bd593bab36968778b95ed4a1a12ec82d2350d351.1920x1080.jpg",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.1920x1080.jpg",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_21d0dcbd4c37f7d3fadfafad3c6cd729d616ec7d.1920x1080.jpg"
+    },
+    "trailer": "https://www.youtube.com/watch?v=sc4_dXjkCl8",
+    "position": "65% 50%",
+    "sceneFocus": {
+      "hero": "86% 51%",
+      "1": "39% 45%",
+      "2": "40% 59%"
+    }
+  },
+  "shadows": {
+    "credit": "Ubisoft",
+    "source": "https://store.steampowered.com/app/3159330/",
+    "alts": {
+      "1": "Naoe watches an outstretched arm as sparks lift from the burning buildings behind her.",
+      "2": "A windswept pine clings to a rocky outcrop above a misty green mountain valley.",
+      "hero": "Naoe and Yasuke stand back to back before a torii gate in a scarlet bamboo grove."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/81bbd04dae05b0a52dc62818dc5219abeb849f8d/ss_81bbd04dae05b0a52dc62818dc5219abeb849f8d.1920x1080.jpg",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/2e74c5442faa027ea699dcfa15be173b43a8d37a/ss_2e74c5442faa027ea699dcfa15be173b43a8d37a.1920x1080.jpg",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/library_hero.jpg"
+    },
+    "trailer": "https://www.youtube.com/watch?v=vovkzbtYBC8",
+    "position": "50% 46%",
+    "sceneFocus": {
+      "hero": "51% 45%",
+      "1": "30% 41%",
+      "2": "93% 39%"
+    }
+  },
+  "phantom-blade": {
+    "credit": "S-GAME Studio / S-GAME Publishing",
+    "source": "https://store.steampowered.com/app/4115450/",
+    "alts": {
+      "1": "A cloaked warrior stands before a towering figure wreathed in fire.",
+      "2": "Three fighters square off on splintered planks in an orange-lit hall strung with red threads.",
+      "hero": "A lone swordsman faces a mist-shrouded opponent at the far end of a weathered wooden walkway."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/f478e4ba5f5ba2e6c733be3a351c0b3e48af159d/ss_f478e4ba5f5ba2e6c733be3a351c0b3e48af159d.1920x1080.jpg",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/0b53fc10d4118e932df3916b1c93fa04ad9f5806/ss_0b53fc10d4118e932df3916b1c93fa04ad9f5806.1920x1080.jpg",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/c6399f479abbecfd9d691705adc7c262f8b5bb86/ss_c6399f479abbecfd9d691705adc7c262f8b5bb86.1920x1080.jpg"
+    },
+    "trailer": "https://www.youtube.com/watch?v=qgJBFa952mY",
+    "position": "48% 53%",
+    "sceneFocus": {
+      "hero": "37% 55%",
+      "1": "48% 48%",
+      "2": "48% 48%"
+    }
+  },
+  "resident-evil-4": {
+    "credit": "Capcom",
+    "source": "https://store.steampowered.com/app/2050650/",
+    "alts": {
+      "1": "A fire burns at the center of a muddy village lane beneath a stone tower and gray sky.",
+      "2": "Ashley sits beside a glowing lantern in an otherwise dark room.",
+      "hero": "A close-up of Leon fades into a blue-black forest and a solitary figure near a wooden marker."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_69810f4cd155912fdfdd21da70181df7d454c874.1920x1080.jpg",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_440756cbcb0231dd325991d38b85d3b60d976b95.1920x1080.jpg",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_hero.jpg"
+    },
+    "trailer": "https://www.youtube.com/watch?v=eR1jueJOXPo",
+    "position": "31% 48%",
+    "sceneFocus": {
+      "hero": "11% 45%",
+      "1": "31% 54%",
+      "2": "55% 40%"
+    }
+  },
+  "first-light": {
+    "credit": "IO Interactive",
+    "source": "https://store.steampowered.com/app/3768760/",
+    "alts": {
+      "1": "A speedboat leaves a white wake on turquoise water between steep jungle cliffs.",
+      "2": "A yellow sports car skids along a sunlit road between stone buildings.",
+      "hero": "A young James Bond raises his pistol against a black and gold backdrop etched with 007."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/22b94f7aa04496557f7b8b797abe8e81c8ac8d94/ss_22b94f7aa04496557f7b8b797abe8e81c8ac8d94.1920x1080.jpg",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/d076a739da6136dc4da2c48750eb6f780d4f826d/ss_d076a739da6136dc4da2c48750eb6f780d4f826d.1920x1080.jpg",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero.jpg"
+    },
+    "trailer": "https://www.youtube.com/watch?v=jfRZRwu4aEc",
+    "position": "63% 45%",
+    "sceneFocus": {
+      "hero": "64% 43%",
+      "1": "57% 65%",
+      "2": "56% 60%"
+    }
+  },
+  "kingdom-come": {
+    "credit": "© 2018 Warhorse Studios s.r.o.",
+    "source": "https://store.steampowered.com/app/379430/",
+    "alts": {
+      "1": "A hooded rider gallops past wildflowers and a stone tower.",
+      "2": "One monk writes at a lectern while another stands beside him in a candlelit cloister.",
+      "hero": "Two riders pass field workers beside a river, with a red-roofed monastery on the far bank."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/ss_9d8c62eb97410cec941377a2f30a8301c9db036f.1920x1080.jpg?t=1770998376",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/ss_613e402777e1a9ab2895eb588aee2fc56b2a3a85.1920x1080.jpg?t=1770998376",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/ss_569b6634835034afe32f186a2edb6e764199bfa5.1920x1080.jpg?t=1770998376"
+    },
+    "trailer": "https://www.youtube.com/watch?v=tpnuBdG9txM",
+    "sceneFocus": {
+      "hero": "72% 47%",
+      "1": "52% 43%",
+      "2": "33% 43%"
+    }
+  },
+  "sekiro": {
+    "credit": "© 2019–2020 FromSoftware, Inc.",
+    "source": "https://store.steampowered.com/app/814380/",
+    "alts": {
+      "1": "Wolf stands on a curved tile roof above a forest of red maples.",
+      "2": "Wolf leaps over a masked opponent’s polearm on a bridge strewn with red leaves.",
+      "hero": "Wolf swings across a snowy ravine toward a castle as pink light breaks through the clouds."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_1e6f5540866a5564d65df915c22fe1e57e336a6f.1920x1080.jpg?t=1762888662",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg?t=1762888662",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662"
+    },
+    "trailer": "https://www.youtube.com/watch?v=rXMX4YJ7Lks",
+    "sceneFocus": {
+      "hero": "24% 44%",
+      "1": "93% 64%",
+      "2": "41% 43%"
+    }
+  },
+  "expedition-33": {
+    "credit": "Sandfall Interactive / Kepler Interactive",
+    "source": "https://store.steampowered.com/app/1903340/",
+    "alts": {
+      "1": "Four expedition members gather among pink flowers beneath a glowing blue sky.",
+      "2": "A red light catches the dirt and scratches on Gustave’s face.",
+      "hero": "Two figures overlook a fractured city, with dark rock suspended above the rooftops."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1794930905",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_b8089016095e6a16e324a59c45b2f24a439bd0b3.1920x1080.jpg?t=1794930905",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.1920x1080.jpg?t=1794930905"
+    },
+    "trailer": "https://www.youtube.com/watch?v=ejgW-upPMgk",
+    "sceneFocus": {
+      "hero": "40% 60%",
+      "1": "58% 58%",
+      "2": "57% 42%"
+    }
+  },
+  "pragmata": {
+    "credit": "© CAPCOM",
+    "source": "https://store.steampowered.com/app/3357650/",
+    "alts": {
+      "1": "Earth hangs above the sprawling pipes and walkways of the lunar research station.",
+      "2": "A humanoid machine raises one arm into a bright beam of blue light.",
+      "hero": "Diana, wearing a blue jacket, looks to one side with Hugh’s spacesuit visible behind her."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.1920x1080.jpg?t=1791454600",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/47776629e71f7769f2482259258a1aeb9babe31c/ss_47776629e71f7769f2482259258a1aeb9babe31c.1920x1080.jpg?t=1791454600",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e8f77d8e2ee8098847306490803433950e7c90fc/ss_e8f77d8e2ee8098847306490803433950e7c90fc.1920x1080.jpg?t=1791454600"
+    },
+    "trailer": "https://www.youtube.com/watch?v=TzBtbtOghV0",
+    "sceneFocus": {
+      "hero": "77% 39%",
+      "1": "35% 28%",
+      "2": "47% 42%"
+    }
+  },
+  "fmv": {
+    "credit": "想象颗粒",
+    "source": "https://store.steampowered.com/app/3185890/",
+    "alts": {
+      "1": "White boxing gloves are held out to a young man in a bow tie beside a pool.",
+      "2": "A boxer kneels on the canvas as two Chinese dialogue choices appear on the left.",
+      "hero": "Six characters are lit in red around a boxing arena, including a fighter wearing red gloves."
+    },
+    "sources": {
+      "1": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185890/6909dd13a58353335f0be1ca2bab51c9661dfd53/ss_6909dd13a58353335f0be1ca2bab51c9661dfd53.1920x1080.jpg?t=1763102208",
+      "2": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185890/00ec7d7e96538c668496a7105fec4867ed58a7fa/ss_00ec7d7e96538c668496a7105fec4867ed58a7fa.1920x1080.jpg?t=1763102208",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185890/library_hero.jpg"
+    },
+    "trailer": "https://store.steampowered.com/app/3185890/?l=english",
+    "sceneFocus": {
+      "hero": "74% 48%",
+      "1": "54% 44%",
+      "2": "75% 57%"
+    }
+  },
+  "grand-theft-auto-vi": {
+    "credit": "Rockstar Games",
+    "source": "https://www.rockstargames.com/VI/media/videos",
+    "trailer": "https://www.youtube.com/watch?v=VQRLujxTm3c"
+  },
+  "ocarina-of-time": {
+    "credit": "Nintendo",
+    "source": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
+    "trailer": "https://www.youtube.com/watch?v=VuzYYfGy4fc"
+  },
+  "cyberpunk-2077": {
+    "credit": "CD PROJEKT RED",
+    "source": "https://press.cdprojektred.com/en/224/797",
+    "trailer": "https://www.youtube.com/watch?v=iRswiS_NvgA"
+  },
+  "fallout-new-vegas": {
+    "credit": "Bethesda Softworks",
+    "source": "https://store.steampowered.com/app/22380/Fallout_New_Vegas/",
+    "trailer": "https://store.steampowered.com/app/22380/Fallout_New_Vegas/"
+  },
+  "rv-there-yet": {
+    "credit": "Nuggets Entertainment",
+    "source": "https://store.steampowered.com/app/3949040/RV_There_Yet/",
+    "trailer": "https://www.youtube.com/watch?v=H7mXFwVNX6Y"
+  }
+}

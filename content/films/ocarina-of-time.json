@@ -1,0 +1,30 @@
+{
+  "source": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
+  "credit": "Nintendo",
+  "scenes": [
+    {
+      "alt": "Young Link turns toward the glow of Navi in the Kokiri Forest.",
+      "position": "52% 50%",
+      "portrait": "53% 50%",
+      "asset": "https://assets.nintendo.com/video/upload/Marketing2/DNDPqUcrg1784158469aaH8EIiMcjzbYSlnG0ncVJW3rSzR35s0l1pKOdPLJAm2y/trailer/Switch2_TLoZ-OoT_Overview_TRL_Web_H264.mp4",
+      "start": 26.71,
+      "end": 30.53
+    },
+    {
+      "alt": "Beyond Hyrule Field, Death Mountain rises in the morning light. An overhead view follows a path through the woods.",
+      "position": "49% 50%",
+      "portrait": "50% 50%",
+      "asset": "https://assets.nintendo.com/video/upload/Marketing2/DNDPqUcrg1784158469aaH8EIiMcjzbYSlnG0ncVJW3rSzR35s0l1pKOdPLJAm2y/section_overview/Switch2_TLoZ-OoT_Overview_TRL_Web_7_H264.mp4",
+      "start": 1.21,
+      "end": 6.56
+    },
+    {
+      "alt": "Link stands among wildflowers at the foot of the Great Deku Tree.",
+      "position": "50% 50%",
+      "portrait": "50% 50%",
+      "asset": "https://assets.nintendo.com/video/upload/Marketing2/DNDPqUcrg1784158469aaH8EIiMcjzbYSlnG0ncVJW3rSzR35s0l1pKOdPLJAm2y/trailer/Switch2_TLoZ-OoT_Overview_TRL_Web_H264.mp4",
+      "start": 30.94,
+      "end": 35.53
+    }
+  ]
+}

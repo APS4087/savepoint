@@ -1,0 +1,30 @@
+{
+  "source": "https://store.steampowered.com/app/3949040/RV_There_Yet/",
+  "credit": "Nuggets Entertainment",
+  "scenes": [
+    {
+      "alt": "The RV is parked under palms on a bright beach in St. Búttin Bay, with crewmates nearby.",
+      "position": "50% 50%",
+      "portrait": "53% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/3949040/1309387426/dce3fd504257a257abfe259fa3207a0bcf499582/1789049802/hls_264_master.m3u8?t=1789134288",
+      "start": 0.54,
+      "end": 3.39
+    },
+    {
+      "alt": "From the cab, a timber bridge lines up with the windshield. A crewmate gives a thumbs-up.",
+      "position": "49% 50%",
+      "portrait": "51% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/3949040/750434220/4debbf5fe1ea5546b18ab2c4c608e94b04a2a95f/1760356005/hls_264_0_video.m3u8",
+      "start": 10.21,
+      "end": 15.74
+    },
+    {
+      "alt": "From a rocky overlook, sandstone cliffs rise over pines on the way home.",
+      "position": "51% 50%",
+      "portrait": "52% 50%",
+      "asset": "https://video.akamai.steamstatic.com/store_trailers/3949040/750434220/4debbf5fe1ea5546b18ab2c4c608e94b04a2a95f/1760356005/hls_264_0_video.m3u8",
+      "start": 53.44,
+      "end": 56.97
+    }
+  ]
+}

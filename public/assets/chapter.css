@@ -1,0 +1,299 @@
+html:has(.ch-main) {
+  scrollbar-gutter: auto;
+  scroll-padding-top: 0;
+}
+.chapter-page,
+.ch-main {
+  background: #eeefed;
+  color: #191a1c;
+}
+.ch-main {
+  --ch-paper: #eeefed;
+  --ch-ink: #191a1c;
+  --ch-muted: #535450;
+  --ch-rule: #bfc1bd;
+  --ch-gutter: clamp(1.3rem, 4vw, 5rem);
+  --edge: clamp(1.2rem, 3.25vw, 4.25rem);
+  --ch-control-top: max(.7rem, 2.2vh, env(safe-area-inset-top));
+  --ch-paper-margin: calc(var(--ch-control-top) + 3.65rem);
+  width: 100%;
+  min-height: 100svh;
+  font-family: var(--sans);
+}
+.ch-main:focus {
+  outline: none;
+}
+.ch-main :is(h1, h2, p, figure, dl, dd) {
+  margin: 0;
+}
+.ch-main :is(a, button):focus-visible {
+  outline: 2px solid #515278;
+  outline-offset: 4px;
+}
+
+.ch-cover {
+  --screen: 100vh;
+  --pause: 10vh;
+  --bottom: max(1.4rem, 5vh, env(safe-area-inset-bottom));
+  position: relative;
+  isolation: isolate;
+  display: flow-root;
+  overflow: clip;
+}
+@supports (height: 100dvh) {
+  .ch-cover {
+    --screen: 100dvh;
+    --pause: 10dvh;
+    --bottom: max(1.4rem, 5dvh, env(safe-area-inset-bottom));
+  }
+}
+.ch-sheet,
+.ch-hud {
+  position: relative;
+  height: var(--screen);
+  pointer-events: none;
+}
+.ch-sheet {
+  z-index: 1;
+}
+.ch-hud {
+  z-index: 4;
+  overflow: clip;
+  color: #fffefa;
+  background:
+    linear-gradient(to bottom, #0b101238, transparent min(15vh, 8rem)),
+    linear-gradient(to top, #0b10122c, transparent min(11vh, 6rem));
+}
+.ch-hud + .ch-sheet {
+  margin-top: calc(0px - var(--screen));
+}
+.journal-ready .ch-hud {
+  position: sticky;
+  top: 0;
+}
+.ch-topline {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 0;
+  pointer-events: none;
+  color: #fffefa;
+}
+/* Before enhancement the ink inverts against the photographs and the paper. */
+.ch-topline:not([data-surface]) {
+  color: white;
+  mix-blend-mode: difference;
+}
+.ch-return,
+.ch-progress {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: inherit;
+  text-shadow: 0 1px 4px #101210c2;
+  -webkit-tap-highlight-color: transparent;
+  isolation: isolate;
+}
+.ch-return {
+  pointer-events: auto;
+  position: absolute;
+  top: var(--ch-control-top);
+  left: max(var(--edge), env(safe-area-inset-left));
+  gap: 0.46rem;
+  font: 560 0.88rem/1 var(--sans);
+}
+.ch-topline[data-surface="film"] .ch-return {
+  text-shadow: 0 1px 2px #090d0f, 0 0 5px #090d0fc7;
+}
+.ch-topline[data-surface="paper"] {
+  color: var(--ch-ink);
+}
+.ch-topline[data-surface="paper"] .ch-return {
+  text-shadow: none;
+}
+/* This strip starts at the paper's own edge. Both the margin and the link
+   stick to the reading viewport while complete lines of text pass below. */
+.ch-paper-margin {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  height: 0;
+  pointer-events: none;
+}
+.ch-paper-margin::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--ch-paper-margin);
+  background: linear-gradient(var(--ch-paper) calc(100% - .9rem), transparent);
+}
+.ch-main .ch-colophon {
+  padding-block-start: max(calc(var(--ch-paper-margin) + .5rem), clamp(3.2rem, 8vw, 9rem));
+}
+.ch-colophon :is([id], a), .ch-footer a {
+  scroll-margin-block-start: var(--ch-paper-margin);
+}
+.ch-return span {
+  font-family: system-ui, sans-serif;
+  font-size: 1.2rem;
+}
+.ch-return:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.ch-progress {
+  position: absolute;
+  gap: 0.9rem;
+  padding-inline: 0.2rem;
+  bottom: var(--bottom);
+  right: max(var(--edge), env(safe-area-inset-right));
+}
+.ch-counter {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4em;
+  font: 540 0.79rem/1.2 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+.ch-counter b {
+  font-weight: 760;
+}
+.ch-counter i {
+  opacity: 0.7;
+  font-weight: 450;
+  font-style: normal;
+}
+.ch-down {
+  position: relative;
+  width: 0.74rem;
+  height: 1.25rem;
+  filter: drop-shadow(0 1px 3px #101110a6);
+}
+.ch-down::before,
+.ch-down::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+}
+.ch-down::before {
+  height: 100%;
+  border-left: 1.5px solid;
+}
+.ch-down::after {
+  width: 0.5rem;
+  height: 0.5rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateX(-41%) rotate(45deg);
+}
+.ch-topline:not([data-surface="paper"]) .ch-return:focus-visible {
+  outline-color: white;
+  box-shadow: 0 0 0 4px #16171299;
+}
+.ch-photo,
+.ch-frame,
+.ch-frame :is(img, video) {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ch-frame {
+  position: relative;
+}
+.ch-footage {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.ch-footage[data-ready] {
+  opacity: 1;
+}
+.ch-photo {
+  position: relative;
+  overflow: hidden;
+  background: #1c1d1c;
+  isolation: isolate;
+}
+.ch-frame :is(img, video) {
+  object-fit: cover;
+  object-position: var(--photo-focus, 50% 50%);
+}
+.ch-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: clamp(4.25rem, 19vh, 14rem) calc(var(--edge) + 5.75rem) var(--bottom) var(--edge);
+  color: #fffefa;
+  pointer-events: none;
+  background: linear-gradient(0deg, rgb(10 12 12 / .67), rgb(10 12 12 / .24) 50%, transparent);
+}
+.ch-main .ch-title {
+  margin-left: -0.03em;
+  font: 400 clamp(3.15rem, var(--ch-title-size), 10.6rem)/0.91 var(--serif);
+  letter-spacing: -0.044em;
+  text-wrap: balance;
+  text-shadow: 0 1px 12px rgb(12 12 12 / .22);
+}
+.ch-title em {
+  font-style: italic;
+  font-weight: inherit;
+}
+.ch-title:lang(zh-Hans) {
+  font-family: 'Songti SC', 'Noto Serif CJK SC', 'Microsoft YaHei', serif;
+  line-height: 1.13;
+}
+@media (max-aspect-ratio: 4/5) {
+  .ch-frame :is(img, video) {
+    object-position: var(--phone-focus, var(--photo-focus));
+  }
+}
+@media (max-width: 46rem) {
+  .ch-cover {
+    --bottom: max(1.1rem, 3.8vh, env(safe-area-inset-bottom));
+  }
+  .ch-caption {
+    padding-right: var(--edge);
+    padding-bottom: calc(var(--bottom) + 3.35rem);
+  }
+  .ch-main .ch-title {
+    font-size: clamp(3rem, 13.3vw, 6.1rem);
+  }
+  .ch-main .ch-title:lang(zh-Hans) {
+    font-size: clamp(2.4rem, 9.6vw, 4.4rem);
+  }
+}
+@media (max-height: 32rem) and (orientation: landscape) {
+  .ch-main .ch-title {
+    font-size: min(var(--ch-title-size), 17vh);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .journal-ready .ch-cover::after {
+    content: '';
+    display: block;
+    height: var(--pause);
+  }
+  .journal-ready .ch-sheet {
+    position: sticky;
+    top: 0;
+  }
+  .journal-ready .ch-sheet + .ch-sheet {
+    margin-top: var(--pause);
+  }
+  .ch-sheet[data-covered] .ch-photo {
+    visibility: hidden;
+  }
+}
+
+@media (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  .ch-cover {
+    --reveal-length: 1.36;
+    --pause: calc(var(--screen) * .46);
+  }
+}
+
+:is(#story, #captures)[tabindex="-1"]:focus {
+  outline: none;
+}

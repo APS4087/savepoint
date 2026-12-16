@@ -1,0 +1,31 @@
+{
+  "source": "https://press.cdprojektred.com/en/224/797",
+  "credit": "CD PROJEKT RED",
+  "captureBackdrop": "hero",
+  "scenes": [
+    {
+      "alt": "A luminous blue koi glides over the lanterns and spectators at the Japantown parade.",
+      "position": "47% 50%",
+      "portrait": "43% 50%",
+      "asset": "https://press.cdn.cdpr.app/media/assets/797/CP2077UE_Nintendo_Switch_2_parade_broll_EN.mov",
+      "start": 6.25,
+      "end": 12.42
+    },
+    {
+      "alt": "V walks past food stalls and glowing signs in a crowded Night City market.",
+      "position": "52% 50%",
+      "portrait": "54% 50%",
+      "asset": "https://press.cdn.cdpr.app/media/assets/797/CP2077UE_Nintendo_Switch_2_exploration_broll_EN.mov",
+      "start": 6.1,
+      "end": 12.23
+    },
+    {
+      "alt": "A motorcycle follows traffic beneath the billboards of Night City.",
+      "position": "50% 50%",
+      "portrait": "50% 50%",
+      "asset": "https://press.cdn.cdpr.app/media/assets/797/CP2077UE_Nintendo_Switch_2_driving_mix_broll_EN.mov",
+      "start": 10.81,
+      "end": 14.64
+    }
+  ]
+}

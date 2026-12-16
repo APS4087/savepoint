@@ -1,0 +1,21 @@
+{
+  "source": "https://www.playstation.com/en-us/games/clair-obscur--expedition-33/",
+  "credit": "Sandfall Interactive / Kepler Interactive",
+  "scenes": [
+    {
+      "alt": "A golden arc frames the monolith as the glowing number on its face breaks into sparks.",
+      "position": "50% 50%",
+      "portrait": "50% 50%"
+    },
+    {
+      "alt": "Three figures walk down a flower-lined street between crowds gathered beneath canvas awnings.",
+      "position": "50% 50%",
+      "portrait": "54% 55%"
+    },
+    {
+      "alt": "The camera pulls back through a group facing a distant figure as red petals drift through a sunlit clearing.",
+      "position": "50% 50%",
+      "portrait": "52% 51%"
+    }
+  ]
+}

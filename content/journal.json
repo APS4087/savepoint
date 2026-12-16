@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "tsushima",
+    "title": "Ghost of Tsushima Director’s Cut",
+    "lines": ["Ghost of", "Tsushima"],
+    "edition": "Director’s Cut",
+    "studio": "Sucker Punch Productions",
+    "genre": "Samurai adventure",
+    "platform": "Steam",
+    "setting": "Tsushima Island, 1274",
+    "lede": "A gust bends the pampas grass and shows Jin a way across the island.",
+    "intro": "Wind ripples through the pampas on Tsushima. Jin Sakai rides across an occupied island, carrying the lessons his uncle taught him about how a samurai should live.",
+    "storyTitle": "Follow the wind",
+    "story": [
+      "Lord Shimura raised his nephew Jin to face an opponent openly. When the Mongol fleet lands on Tsushima, that lesson follows Jin into villages where a fair fight could cost someone else their life. The growing distance between these two men gives the invasion a painfully familiar scale.",
+      "Set a destination and the grass leans toward it. Follow a fox off the road and it might lead Jin under a small shrine gate. In quieter places he can sit and piece together a haiku. These detours let you spend some time with the island he is trying to save."
+    ],
+    "source": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+    "personal": []
+  },
+  {
+    "slug": "shadows",
+    "title": "Assassin’s Creed Shadows",
+    "lines": ["Assassin’s Creed", "Shadows"],
+    "edition": "",
+    "studio": "Ubisoft Québec",
+    "genre": "Historical action RPG",
+    "platform": "Steam",
+    "setting": "Japan, late Sengoku period",
+    "lede": "Naoe looks for a foothold on a castle that Yasuke can enter through the front gate.",
+    "intro": "Naoe knows what an army looks like from the villages of Iga. Yasuke sees it from the side of Oda Nobunaga as his hold on Japan grows.",
+    "storyTitle": "Two ways into the castle",
+    "story": [
+      "Naoe grew up in Iga, where her father trained her as a shinobi. Yasuke arrives in Japan from overseas and enters the service of Oda Nobunaga. The push to unify the country reaches them from opposite directions, and each carries a different account of what that campaign costs.",
+      "A castle wall tells you something about both of them. Naoe looks up for a place to swing onto the roof. Yasuke can walk through the gate in full armor. Travel between castles and the seasons change around them, altering the light, the cover and the sound of their approach."
+    ],
+    "source": "https://www.ubisoft.com/en-us/game/assassins-creed/shadows",
+    "personal": []
+  },
+  {
+    "slug": "phantom-blade",
+    "title": "Phantom Blade Zero",
+    "lines": ["Phantom", "Blade Zero"],
+    "edition": "",
+    "studio": "S-GAME",
+    "genre": "Wuxia action RPG",
+    "platform": "Steam",
+    "setting": "The Wulin",
+    "lede": "Soul has sixty-six days to clear his name before his wounded heart gives out.",
+    "intro": "Someone has murdered Soul’s master and left him to take the blame. With sixty-six days to live, he sets out through the Wulin to find the truth.",
+    "storyTitle": "Sixty-six borrowed days",
+    "story": [
+      "Soul survives a wound to the heart with an unusually precise prognosis. His master is dead, his former allies have reason to suspect him, and the people who know what happened are scattered across the Wulin. He has a little over two months to reach them.",
+      "S-GAME draws on the choreography of Chinese martial arts cinema. Watch two fighters long enough and you can follow a whole exchange through a shift in footing or a turn of the shoulder. Away from the duels, narrow passages and concealed mechanisms reward a much slower look around."
+    ],
+    "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+    "personal": []
+  },
+  {
+    "slug": "resident-evil-4",
+    "title": "Resident Evil 4",
+    "lines": ["Resident", "Evil 4"],
+    "edition": "2023 remake",
+    "studio": "Capcom",
+    "genre": "Survival horror",
+    "platform": "Steam",
+    "setting": "Rural Spain, 2004",
+    "lede": "Leon comes looking for Ashley Graham, and an entire village turns at the sound of a bell.",
+    "intro": "Leon Kennedy comes to a remote village looking for the president’s missing daughter. A bell rings across the square, and the whole village seems to hear it.",
+    "storyTitle": "When the bell rings",
+    "story": [
+      "Six years after Raccoon City, Leon works for the US government. A lead on Ashley Graham brings him down a muddy forest road to a house where the first conversation goes badly wrong. By the time the road opens onto the village square, being out in the open feels like a mistake.",
+      "The remake keeps the camera close over Leon’s shoulder. Turning to look at one sound means losing sight of the doorway behind him. Even the little pauses feel expressive. Inside his attaché case, there is just enough quiet to decide which supplies deserve the last few squares."
+    ],
+    "source": "https://news.capcomusa.com/2023/03/24/resident-evil-4-is-out-now/",
+    "personal": []
+  },
+  {
+    "slug": "first-light",
+    "title": "007 First Light",
+    "lines": ["007", "First Light"],
+    "edition": "",
+    "studio": "IO Interactive",
+    "genre": "Espionage adventure",
+    "platform": "Steam",
+    "setting": "Iceland and beyond",
+    "lede": "An incident in Iceland gives MI6 its first good look at a young James Bond.",
+    "intro": "An incident in Iceland puts a young Royal Navy airman on MI6’s radar. James Bond arrives at training with good instincts and a habit of ignoring instructions.",
+    "storyTitle": "Before the number",
+    "story": [
+      "At twenty-six, Bond is a recruit with someone looking over his shoulder. His actions in Iceland earn him a place in the newly revived 00 programme, where his instructors have to decide whether his appetite for risk is a qualification or a liability.",
+      "IO Interactive sends him from the windswept research site to assignments where knowing what to say matters as much as what he can do in a chase. A conversation buys time to read a room. Watching this younger Bond improvise makes the polished agent of the films feel a little less inevitable."
+    ],
+    "source": "https://ioi.dk/007firstlightgame",
+    "personal": []
+  },
+  {
+    "slug": "kingdom-come",
+    "title": "Kingdom Come: Deliverance",
+    "lines": ["Kingdom Come:", "Deliverance"],
+    "edition": "",
+    "studio": "Warhorse Studios",
+    "genre": "Historical RPG",
+    "platform": "Steam",
+    "setting": "Bohemia, 1403",
+    "lede": "Henry owes his father a morning of errands when a royal quarrel reaches their village.",
+    "intro": "Henry starts the day running errands for his father, a blacksmith in Skalitz. A dispute over the Bohemian crown reaches their village before the day is out.",
+    "storyTitle": "The blacksmith’s son",
+    "story": [
+      "In Skalitz, Henry’s concerns fit inside a morning. His father needs supplies for the forge, somebody owes the family money, and his friends have plans of their own. When the town is attacked, the war between King Wenceslas and his half-brother Sigismund takes away the people who made that morning ordinary.",
+      "Leaving home does little to improve Henry’s qualifications. He has to find someone to teach him to read, and the first time he picks up a sword he looks much like a blacksmith’s son. Learning a skill or winning a stranger’s trust can take up a whole afternoon in Bohemia."
+    ],
+    "source": "https://store.steampowered.com/app/379430/Kingdom_Come_Deliverance/",
+    "personal": []
+  },
+  {
+    "slug": "sekiro",
+    "title": "Sekiro: Shadows Die Twice",
+    "lines": ["Sekiro:", "Shadows Die Twice"],
+    "edition": "",
+    "studio": "FromSoftware",
+    "genre": "Shinobi action adventure",
+    "platform": "Steam",
+    "setting": "Ashina, Sengoku Japan",
+    "lede": "Above Ashina’s snowbound streets, Wolf follows the rooftops back to the boy he swore to protect.",
+    "intro": "Snow settles on the roofs of Ashina. A shinobi who has lost an arm crosses those roofs to reach Kuro, the boy he swore to protect.",
+    "storyTitle": "Above the castle gates",
+    "story": [
+      "The boy is the Divine Heir, and his bloodline has made him valuable to a clan facing the loss of its territory. Wolf has already failed once to bring him to safety. A sculptor in a dilapidated temple gives the shinobi a prosthetic arm and a way back into Ashina.",
+      "From the road, Ashina Castle looks impossibly high. From a hanging branch, the tiled roofs form a path. The grappling hook makes distance feel different here, just as the sharp ring of a well-timed deflection changes how you hear a fight. Both take a little learning before they feel like second nature."
+    ],
+    "source": "https://www.sekirothegame.com/",
+    "personal": []
+  },
+  {
+    "slug": "expedition-33",
+    "title": "Clair Obscur: Expedition 33",
+    "lines": ["Clair Obscur:", "Expedition 33"],
+    "edition": "",
+    "studio": "Sandfall Interactive",
+    "genre": "Turn-based RPG",
+    "platform": "Steam",
+    "setting": "Lumière and the Continent",
+    "lede": "I didn’t expect to get so attached so soon.",
+    "intro": "If you asked me why Expedition 33 is my number one, I’d start with the music. And the art is just beautiful. Even in that photo I took of my screen, you can see the warm light on Gustave’s face.",
+    "storyTitle": "Gustave and Sophie",
+    "story": [
+      "When Sophie said, “I… wanted to see you wearing it,” I realised how much I already cared about these two. I’d barely met them. That’s how good the writing is."
+    ],
+    "source": "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/",
+    "personal": []
+  },
+  {
+    "slug": "pragmata",
+    "title": "PRAGMATA",
+    "lines": ["PRAGMATA"],
+    "edition": "",
+    "studio": "Capcom",
+    "genre": "Science-fiction adventure",
+    "platform": "Steam",
+    "setting": "Lunar research station",
+    "lede": "Two travelers on the Moon pass half-printed fragments of the world they are trying to reach.",
+    "intro": "An injured investigator and a young android cross a lunar station that can print pieces of Earth. Its machines are still working, although the people are gone.",
+    "storyTitle": "A piece of Earth",
+    "story": [
+      "When a lunar research station stops answering, Hugh travels there with an investigation team. He wakes after a disaster to find that an android named Diana has saved his life. The facility was built to print almost anything from a mineral found on the Moon. It has been busy in the crew’s absence.",
+      "Hugh carries Diana on his back. As he moves, she works through the digital defenses of the machines around them. Both actions happen at once, with the player responsible for each. Between encounters they come across unfinished copies of places on Earth, the planet they are trying to reach together."
+    ],
+    "source": "https://store.steampowered.com/app/3357650/PRAGMATA/",
+    "personal": []
+  },
+  {
+    "slug": "fmv",
+    "title": "我打不过漂亮的她们",
+    "lines": ["我打不过", "漂亮的她们"],
+    "edition": "",
+    "studio": "想象颗粒",
+    "genre": "Interactive film",
+    "platform": "Steam",
+    "setting": "Underground boxing circuit",
+    "lede": "An old loss draws retired boxer Shi Lei back into the ring.",
+    "intro": "Years after leaving the underground boxing circuit, Shi Lei is pulled back by a death he never understood. This time, you decide which questions he asks.",
+    "storyTitle": "After the last bout",
+    "story": [
+      "Shi Lei once made his name in the underground ring and retired at the height of his career. Years later, the circumstances surrounding his lover’s death draw him back. The people he meets have their own ties to boxing, and getting close to one of them can change what he learns about the others.",
+      "The actors play out three possible lives for the same boxer. A bond between teacher and student can lead him back to competition. Elsewhere he can pursue the people behind his loss, or try to build a life beyond the ring. A choice cuts to another filmed scene and a different conversation."
+    ],
+    "source": "https://store.steampowered.com/app/3185890/",
+    "personal": []
+  },
+  {
+    "slug": "grand-theft-auto-vi",
+    "title": "Grand Theft Auto VI",
+    "lines": ["Grand Theft", "Auto VI"],
+    "edition": "",
+    "studio": "Rockstar Games",
+    "genre": "Open-world adventure",
+    "platform": "Xbox Series S",
+    "setting": "Vice City and the state of Leonida",
+    "lede": "The first light over Vice City catches in the canals before it reaches the road.",
+    "intro": "Jason Duval and Lucia Caminos are trying to build a life together in Leonida. One job goes wrong, and the trouble reaches well beyond their corner of the Keys.",
+    "storyTitle": "Out past Vice City",
+    "story": [
+      "Along the coast, apartment towers crowd the beach. Farther inland, power lines cut across flat stretches of wetland. Driving between those places gives Jason and Lucia’s story a particular scale. There is a lot of ground to cover with the one person you can still trust."
+    ],
+    "source": "https://www.rockstargames.com/VI/",
+    "personal": []
+  },
+  {
+    "slug": "ocarina-of-time",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "lines": ["The Legend of Zelda:", "Ocarina of Time"],
+    "edition": "",
+    "studio": "Nintendo",
+    "genre": "Adventure",
+    "platform": "Nintendo Switch 2",
+    "setting": "Hyrule",
+    "lede": "Link learns a melody as a child and carries it into a Hyrule seven years older.",
+    "intro": "A fairy wakes Link in the Kokiri Forest. His journey takes him past the forest gates, across Hyrule Field and into the Temple of Time.",
+    "storyTitle": "A familiar tune",
+    "story": [
+      "Returning to a place seven years later means learning it twice. A childhood friend is older, a familiar path has changed, and a tune someone taught Link still works when he raises the ocarina."
+    ],
+    "source": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
+    "personal": []
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "title": "Cyberpunk 2077",
+    "lines": ["Cyberpunk", "2077"],
+    "edition": "",
+    "studio": "CD PROJEKT RED",
+    "genre": "Role-playing game",
+    "platform": "Nintendo Switch 2",
+    "setting": "Night City",
+    "lede": "A luminous fish floats between the buildings of Japantown, high above the crowd.",
+    "intro": "V makes a living taking jobs in Night City. After a heist goes wrong, the voice of Johnny Silverhand takes up residence in V’s head.",
+    "storyTitle": "Street level",
+    "story": [
+      "A few turns can take V from a crowded market to a road underneath a row of billboards. The view from a motorcycle gives the city a different rhythm. On foot there’s time to stop under a shop awning and hear a conversation."
+    ],
+    "source": "https://www.cyberpunk.net/us/en/",
+    "personal": []
+  },
+  {
+    "slug": "fallout-new-vegas",
+    "title": "Fallout: New Vegas",
+    "lines": ["Fallout:", "New Vegas"],
+    "edition": "",
+    "studio": "Obsidian Entertainment",
+    "genre": "Role-playing game",
+    "platform": "Steam",
+    "setting": "The Mojave Wasteland, 2281",
+    "lede": "In the Mojave, you can see the lights of the Strip long before you reach its gates.",
+    "intro": "A courier wakes in Goodsprings after someone steals the package they were hired to deliver. Following that trail leads straight into a struggle over New Vegas.",
+    "storyTitle": "The road from Goodsprings",
+    "story": [
+      "Out on the highway, a giant dinosaur marks a motel and an old roller coaster rises over Primm. By the time the courier reaches the Strip, the New California Republic, Caesar’s Legion and Mr. House each have a different proposal for the future of the Mojave."
+    ],
+    "source": "https://fallout.bethesda.net/en-US/games/fallout-new-vegas",
+    "personal": []
+  },
+  {
+    "slug": "rv-there-yet",
+    "title": "RV There Yet?",
+    "lines": ["RV There", "Yet?"],
+    "edition": "",
+    "studio": "Nuggets Entertainment",
+    "genre": "Cooperative driving adventure",
+    "platform": "Steam",
+    "setting": "Mabutts Valley",
+    "lede": "One friend has the wheel. Another is outside looking for a tree to hook the winch to.",
+    "intro": "The holiday is over, but the way home takes an unexpected turn through Mabutts Valley. The crew has one motorhome to get back to Route 65.",
+    "storyTitle": "Everybody out",
+    "story": [
+      "The winches at either end of the RV turn a bad bend into a group project. Someone has to walk the cable out, someone has to steer, and the angle that looks sensible from the driver’s seat can look very different from the ditch."
+    ],
+    "source": "https://store.steampowered.com/app/3949040/RV_There_Yet/",
+    "personal": []
+  }
+]

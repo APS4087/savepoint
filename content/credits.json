@@ -1,0 +1,113 @@
+{
+  "tsushima": {
+    "developer": "Sucker Punch Productions (original game), Nixxes Software (PC port)",
+    "publisher": "PlayStation Publishing LLC",
+    "release": "2024",
+    "music": "Ilan Eshkeri and Shigeru Umebayashi (original score), Chad Cannon and Bill Hemstapat (Iki Island)",
+    "imagery": "© 2024 Sony Interactive Entertainment LLC",
+    "source": "https://store.steampowered.com/app/2215430/",
+    "talentSource": "https://blog.playstation.com/2021/09/03/ghost-of-tsushima-the-music-of-iki-island/"
+  },
+  "shadows": {
+    "developer": "Ubisoft Québec (lead) and Ubisoft co-development studios",
+    "publisher": "Ubisoft",
+    "release": "2025",
+    "direction": "Charles Benoit (game director)",
+    "source": "https://store.steampowered.com/app/3159330/",
+    "talentSource": "https://news.xbox.com/en-us/2024/05/15/assassins-creed-shadows-interview/"
+  },
+  "phantom-blade": {
+    "developer": "S-GAME Studio",
+    "publisher": "S-GAME Publishing",
+    "release": "2026",
+    "direction": "Soulframe Liang",
+    "source": "https://store.steampowered.com/app/4115450/",
+    "talentSource": "https://store.epicgames.com/news/phantom-blade-zero-interview-hands-on-soulslike"
+  },
+  "resident-evil-4": {
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "release": "2023",
+    "direction": "Yasuhiro Ampo and Kazunori Kadoi",
+    "source": "https://store.steampowered.com/app/2050650/",
+    "talentSource": "https://gameinformer.com/exclusive-interview/2023/02/27/how-capcom-is-modernizing-mechanics-in-resident-evil-4-remake"
+  },
+  "first-light": {
+    "developer": "IO Interactive A/S",
+    "publisher": "IO Interactive A/S",
+    "release": "2026",
+    "music": "The Flight (score), Lana Del Rey and David Arnold (title song)",
+    "imagery": "© 2026 IO Interactive and Metro-Goldwyn-Mayer Studios Inc.",
+    "source": "https://store.steampowered.com/app/3768760/",
+    "talentSource": "https://ioi.dk/007firstlightgame/news/2026/title-sequence-reveal-and-beyond-the-light-4-music"
+  },
+  "kingdom-come": {
+    "developer": "Warhorse Studios",
+    "publisher": "Warhorse Studios, Deep Silver",
+    "release": "2018",
+    "music": "Jan Valta and Adam Sporka",
+    "source": "https://store.steampowered.com/app/379430/",
+    "talentSource": "https://store.steampowered.com/app/794220/"
+  },
+  "sekiro": {
+    "developer": "FromSoftware, Inc.",
+    "publisher": "Activision (outside Asia), FromSoftware (Japan), 方块游戏 (rest of Asia)",
+    "release": "2019",
+    "music": "Yuka Kitamura and Noriyuki Asakura",
+    "source": "https://store.steampowered.com/app/814380/",
+    "talentSource": "https://www.lacedrecords.com/products/sekiro-shadows-die-twice-deluxe-double-cd"
+  },
+  "expedition-33": {
+    "developer": "Sandfall Interactive",
+    "publisher": "Kepler Interactive",
+    "release": "2025",
+    "direction": "Guillaume Broche",
+    "music": "Lorien Testard (score), Alice Duport-Percier (vocals)",
+    "source": "https://store.steampowered.com/app/1903340/",
+    "talentSource": "https://www.expedition33.com/post/composing-the-music"
+  },
+  "pragmata": {
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "release": "2026",
+    "direction": "Yonghee Cho",
+    "source": "https://store.steampowered.com/app/3357650/",
+    "talentSource": "https://blog.playstation.com/2026/03/19/pragmata-interview-combat-hacking-resource-management-and-more/"
+  },
+  "fmv": {
+    "developer": "想象颗粒",
+    "publisher": "想象颗粒",
+    "release": "2025",
+    "source": "https://store.steampowered.com/app/3185890/"
+  },
+  "grand-theft-auto-vi": {
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "release": "2026",
+    "source": "https://www.xbox.com/en-us/games/grand-theft-auto-vi/"
+  },
+  "ocarina-of-time": {
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "release": "2026",
+    "source": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
+  },
+  "cyberpunk-2077": {
+    "developer": "CD PROJEKT RED",
+    "publisher": "CD PROJEKT RED",
+    "release": "2025",
+    "source": "https://www.cdprojekt.com/en/media/news/cyberpunk-2077-ultimate-edition-arrives-on-nintendo-switch-2-today/"
+  },
+  "fallout-new-vegas": {
+    "developer": "Obsidian Entertainment",
+    "publisher": "Bethesda Softworks",
+    "release": "2010",
+    "source": "https://store.steampowered.com/app/22380/Fallout_New_Vegas/"
+  },
+  "rv-there-yet": {
+    "developer": "Nuggets Entertainment",
+    "publisher": "Nuggets Entertainment",
+    "release": "2025",
+    "source": "https://store.steampowered.com/app/3949040/RV_There_Yet/"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "tsushima": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/logo.png",
+    "credit": "Sucker Punch Productions / PlayStation",
+    "description": "Jin in black ink crosses a vermilion sun under the cream-and-black Director’s Cut title."
+  },
+  "shadows": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/logo.png",
+    "credit": "Ubisoft",
+    "description": "The white Assassin’s Creed title sits above Yasuke, Naoe and a torii in a deep scarlet bamboo grove."
+  },
+  "phantom-blade": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/1cd52ca84a3d974c4206e9cb90231956324c5999/library_hero_2x.jpg?t=1793261976",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/31e7af85afd14d7c0881a565b5b205af5b87a81c/logo_2x.png",
+    "credit": "S-GAME Studio / S-GAME Publishing",
+    "description": "A straw hat and long bronze blade cut across a deep green portrait; the pale wordmark stretches across the lower print."
+  },
+  "resident-evil-4": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/logo.png",
+    "credit": "Capcom",
+    "description": "Leon’s profile and a figure in a moonlit forest share the frame above the distressed red-and-white title."
+  },
+  "first-light": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/136e92ac58ef98f53885421391c0f1c08c899cdf/library_hero_2x.jpg?t=1796125511",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/1732e84de3c1dd757c550ba64dcba98e03c8b0e1/logo_2x.png",
+    "credit": "IO Interactive",
+    "description": "Bond aims out of a champagne-lit portrait above the gold 007 emblem and an ivory First Light title."
+  },
+  "kingdom-come": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379430/logo.png",
+    "credit": "© 2018 Warhorse Studios s.r.o.",
+    "description": "Blackletter ink overlays an ochre manuscript scene; Henry bows over the hilt of his sword below."
+  },
+  "sekiro": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/logo.png",
+    "credit": "© 2019–2020 FromSoftware, Inc.",
+    "description": "Wolf stands below the large metal-lettered title, facing the orange light of a burning temple."
+  },
+  "expedition-33": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/logo.png",
+    "credit": "Sandfall Interactive / Kepler Interactive",
+    "description": "The gold Expedition 33 mark fills the dark upper field above four travelers on a broken landscape."
+  },
+  "pragmata": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/2c65f388cb3ac6631c8a38ff1a59903263fc70e9/library_capsule_2x.jpg?t=1791454600",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/405574ce52d96aaad729fa0fe926db98078e8efb/logo_2x.png",
+    "credit": "© CAPCOM",
+    "description": "A black-and-cyan PRAGMATA masthead sits over Diana’s outstretched blue glove and Hugh’s white armor."
+  },
+  "fmv": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185890/library_hero.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3185890/4a1a55d75831cf025d50a34662699add3f334730/logo_schinese_2x.png",
+    "credit": "想象颗粒",
+    "description": "An ensemble lit in crimson and blue sits above the ivory calligraphy of the current Chinese title."
+  },
+  "grand-theft-auto-vi": {
+    "art": "https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_portrait.0_q101pt77mgu.jpg",
+    "wordmark": "https://www.rockstargames.com/VI/_next/static/media/Official_Cover_Art_portrait.0_q101pt77mgu.jpg",
+    "credit": "Rockstar Games",
+    "description": "Jason, Lucia and a collage of Vice City scenes surround the white Grand Theft Auto VI title."
+  },
+  "ocarina-of-time": {
+    "art": "https://assets.nintendo.com/image/upload/Marketing2/DNDPqUcrg1784158469aaH8EIiMcjzbYSlnG0ncVJW3rSzR35s0l1pKOdPLJAm2y/section_overview/game-keyart-medium",
+    "wordmark": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/Marketing2/DNDPqUcrg1784158469aaH8EIiMcjzbYSlnG0ncVJW3rSzR35s0l1pKOdPLJAm2y/section_overview/game-logo",
+    "credit": "Nintendo",
+    "description": "Link looks back at Navi on a sunlit forest path above the gold Ocarina of Time wordmark."
+  },
+  "cyberpunk-2077": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/6399de67cce3cecadce7900e03f6e09ff910a235/library_capsule_2x.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/6399de67cce3cecadce7900e03f6e09ff910a235/library_capsule_2x.jpg",
+    "credit": "CD PROJEKT RED",
+    "description": "V glances over a leather-clad shoulder against a bright yellow background above the Cyberpunk 2077 lettering."
+  },
+  "fallout-new-vegas": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/library_600x900_2x.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/library_600x900_2x.jpg",
+    "credit": "Obsidian Entertainment / Bethesda Softworks",
+    "description": "An armored ranger in a gas mask stands below the metal Fallout: New Vegas title in a red Mojave sunset."
+  },
+  "rv-there-yet": {
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/701632e4a84f8378c23fdf18ae127cb6a0f3f904/library_capsule_2x.jpg",
+    "wordmark": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/701632e4a84f8378c23fdf18ae127cb6a0f3f904/library_capsule_2x.jpg",
+    "credit": "Nuggets Entertainment",
+    "description": "A tilted motorhome and its round-faced crew peek above a green RV There Yet? road sign."
+  }
+}

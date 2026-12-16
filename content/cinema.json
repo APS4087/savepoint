@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "interstellar",
+    "title": "Interstellar",
+    "year": 2014,
+    "kind": "Movie",
+    "format": "169 min",
+    "by": "Christopher Nolan",
+    "cast": "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+    "music": "Hans Zimmer",
+    "paper": "#b5d5e1",
+    "alt": "An astronaut crosses a glacier beneath a wall of ice.",
+    "note": "A father leaves a farm on a dying Earth to search for a new home. His daughter has to live through every year he spends away.",
+    "credit": "Paramount Pictures",
+    "source": "https://tv.apple.com/us/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3",
+    "frames": [
+      {
+        "label": "The cornfields",
+        "alt": "Cooper and his daughter by a downed drone in the fields.",
+        "video": true
+      },
+      {
+        "label": "Endurance",
+        "alt": "The Endurance spins against the darkness of space.",
+        "video": true
+      },
+      {
+        "label": "The cost of an hour",
+        "alt": "Cooper strains in the pilot’s seat.",
+        "video": true
+      }
+    ]
+  },
+  {
+    "slug": "arrival",
+    "title": "Arrival",
+    "year": 2016,
+    "kind": "Movie",
+    "format": "116 min",
+    "by": "Denis Villeneuve",
+    "cast": "Amy Adams, Jeremy Renner, Forest Whitaker",
+    "music": "Jóhann Jóhannsson",
+    "paper": "#eb9670",
+    "alt": "Louise Banks and her team against a cloudy sky.",
+    "note": "Twelve ships hang silently in the sky. A linguist has to find a way to ask a question before anyone can agree on what a word means.",
+    "credit": "Paramount Pictures",
+    "source": "https://tv.apple.com/us/movie/arrival/umc.cmc.20sgkdxqbvucopzt913joa0gr",
+    "frames": [
+      {
+        "label": "The house on the lake",
+        "alt": "A glass house overlooks still water at dusk.",
+        "video": true
+      },
+      {
+        "label": "First contact",
+        "alt": "Louise looks out through her orange protective suit.",
+        "video": true
+      },
+      {
+        "label": "Two sides of the glass",
+        "alt": "A bare hand rests against a luminous partition.",
+        "video": false
+      }
+    ]
+  },
+  {
+    "slug": "predestination",
+    "title": "Predestination",
+    "year": 2014,
+    "kind": "Movie",
+    "format": "97 min",
+    "by": "Michael and Peter Spierig",
+    "cast": "Ethan Hawke, Sarah Snook, Noah Taylor",
+    "music": "Peter Spierig",
+    "paper": "#ecc561",
+    "alt": "A figure carrying a case steps into a blue circle of light.",
+    "note": "In a New York bar, a stranger bets the bartender a bottle of whiskey that he can tell the most unbelievable story he’s ever heard.",
+    "credit": "Sony Pictures",
+    "source": "https://tv.apple.com/us/movie/predestination/umc.cmc.1f5qxpa5dfhhyomoh6v991thq",
+    "frames": [
+      {
+        "label": "A wager at the bar",
+        "alt": "The bartender leans across a dimly lit counter.",
+        "video": true
+      },
+      {
+        "label": "A stranger’s story",
+        "alt": "Light falls through arched windows into a nearly empty room.",
+        "video": false
+      },
+      {
+        "label": "A familiar face",
+        "alt": "Light reflected in the blue iris of an eye.",
+        "video": false
+      }
+    ]
+  },
+  {
+    "slug": "silo",
+    "title": "Silo",
+    "year": 2023,
+    "kind": "Series",
+    "format": "Apple TV",
+    "by": "Graham Yost",
+    "cast": "Rebecca Ferguson, Tim Robbins, Common",
+    "music": "Atli Örvarsson",
+    "paper": "#aabb93",
+    "alt": "Juliette beside the spiral staircase of the silo.",
+    "note": "Ten thousand people live under a hill. Their only view of the outside world comes from a camera that someone occasionally has to go out and clean.",
+    "credit": "Apple TV",
+    "source": "https://tv.apple.com/us/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice",
+    "frames": [
+      {
+        "label": "The underground farms",
+        "alt": "Green plants grow under rows of artificial lights.",
+        "video": true
+      },
+      {
+        "label": "The only way out",
+        "alt": "A figure appears in the amber porthole of the airlock.",
+        "video": true
+      },
+      {
+        "label": "The mechanic",
+        "alt": "Juliette looks up from the shadows.",
+        "video": true
+      }
+    ]
+  },
+  {
+    "slug": "dark",
+    "title": "Dark",
+    "year": 2017,
+    "kind": "Series",
+    "format": "Netflix",
+    "by": "Baran bo Odar and Jantje Friese",
+    "cast": "Louis Hofmann, Lisa Vicari, Oliver Masucci",
+    "music": "Ben Frost",
+    "paper": "#c6b9d5",
+    "alt": "Two figures in yellow raincoats stand between a forest and its reflection.",
+    "note": "A child disappears in Winden. As four families search the woods, the same faces and places keep turning up in different decades.",
+    "credit": "Netflix",
+    "source": "https://www.netflix.com/title/80100172",
+    "frames": [
+      {
+        "label": "The mouth of the cave",
+        "alt": "A yellow raincoat stands out against a dark cave entrance.",
+        "video": false
+      },
+      {
+        "label": "The boy in yellow",
+        "alt": "Jonas stands in front of a chalkboard.",
+        "video": true
+      },
+      {
+        "label": "A gap in time",
+        "alt": "Two hands reach toward one another across a shimmering divide.",
+        "video": false
+      }
+    ]
+  }
+]

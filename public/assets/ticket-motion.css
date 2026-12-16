@@ -1,0 +1,56 @@
+/* The back of the print is shared with the entrance. Only one element
+   owns the named view transition while moving between documents. */
+.pile .passes { display: none; pointer-events: none; grid-area: 1 / 1; --unit: min(20.6vw,33svh); }
+.deck { grid-area: 1 / 1; }
+[data-admission] .deck { view-transition-name: none; pointer-events: none; }
+[data-admission] .passes { display: block; }
+[data-admission="boot"] .deck { visibility: hidden; }
+[data-admission] :is(.cinema-head,.cinema-foot,.sound-toggle) { opacity: 0; }
+[data-admission]::view-transition-group(tickets) { animation-duration: .34s; }
+[data-admission]::view-transition-group(root) { animation-duration: .29s; }
+[data-admission="deal"] .passes { filter: none; }
+[data-admission="deal"] :is(.ticket,.pass,.film-stills) { will-change: transform; }
+@media (max-width: 780px) and (orientation: portrait), (max-aspect-ratio: 4/5) {
+  .pile .passes { --unit: min(29vw,18.6svh); }
+}
+
+/* Cache a paper-sized shadow plane. Filtering all the nested ink and
+   perforations during each 3D turn is expensive at large screen sizes. */
+.pile .pass { filter: none; }
+.pile .pass::before, .ticket::before, .loose-stub::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: .3cqw;
+  border-radius: .65cqw;
+  box-shadow: 0 .21cqw .2cqw .26cqw #392c2166,
+              0 .58cqw .72cqw .22cqw #27221d29,
+              0 1.55cqw 1.62cqw .16cqw #231e191f;
+}
+.pile .pass::before {
+  inset: 1%;
+  border-radius: 3%;
+  box-shadow: 0 2px 2px 1px #29190e44, 1px 5px 5px 1px #29190e33;
+}
+.ticket.cut::before { right: calc(100% - var(--divide)); }
+.loose-stub::before { left: var(--divide); }
+.loose-stub { position: absolute; inset: 0; }
+.box-office.turning .ticket, .box-office.dragging .ticket { will-change: transform; }
+.turning .ticket::after, .dragging .ticket::after { display: none; }
+.ticket.cut { overflow: visible; }
+.cut .loose-stub { pointer-events: none; }
+.loose-stub .ticket-main { visibility: hidden; }
+.loose-stub .ticket-face::before {
+  background: linear-gradient(104deg,transparent 72%,#573d2d45 78%,transparent 89%);
+}
+.loose-stub .stub::before { display: none; }
+@media (max-width: 780px) and (orientation: portrait), (max-aspect-ratio: 4/5) {
+  .ticket.cut::before { right: .3cqw; bottom: calc(100% - var(--divide)); }
+  .loose-stub::before { top: var(--divide); left: .3cqw; }
+  .loose-stub .ticket-face::before { background: linear-gradient(175deg,transparent 72%,#573d2d45 78%,transparent 89%); }
+}
+.cinema:has(.screening[open]) .ticket::after { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .filters button:active, .browse button:active { scale: .92; }
+  .filters button, .browse button { transition: scale .2s var(--ease), color .2s; }
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "the-witcher-4",
+    "title": "The Witcher 4",
+    "subtitle": "",
+    "credit": "CD PROJEKT RED",
+    "source": "https://www.thewitcher.com/us/en/witcher4",
+    "cover": "label.webp",
+    "shots": [
+      { "video": "reel.mp4", "poster": "poster.webp", "alt": "Water runs beneath a stone bridge in snow-covered Kovir." },
+      { "video": "ciri.mp4", "poster": "ciri.webp", "alt": "Ciri turns her face toward the firelight." },
+      { "video": "forest.mp4", "poster": "forest.webp", "alt": "A burst of fire lights up a fight among the trees." }
+    ]
+  },
+  {
+    "slug": "resident-evil-veronica",
+    "title": "Resident Evil Veronica",
+    "credit": "Capcom",
+    "source": "https://store.steampowered.com/app/4824610/Resident_Evil_Veronica/",
+    "cover": "label.webp",
+    "shots": [
+      { "video": "reel.mp4", "poster": "poster.webp", "alt": "Blue rooftops give way to car headlights on a rain-slick Paris street." },
+      { "video": "flashlight.mp4", "poster": "flashlight.webp", "alt": "Claire peers past a flashlight in the dark." },
+      { "video": "cell.mp4", "poster": "cell.webp", "alt": "Red light sweeps across a cell seen through bars." }
+    ]
+  },
+  {
+    "slug": "god-of-war-laufey",
+    "title": "God of War Laufey",
+    "credit": "Santa Monica Studio / PlayStation",
+    "source": "https://www.playstation.com/en-us/games/god-of-war-laufey/",
+    "cover": "label.webp",
+    "shots": [
+      { "video": "reel.mp4", "poster": "poster.webp", "alt": "Faye stands above an autumn valley beside a glowing blue stone." },
+      { "video": "awakening.mp4", "poster": "awakening.webp", "alt": "Golden light gives way to Faye lying among violet petals.", "source": "https://store.playstation.com/en-us/concept/10009461" },
+      { "video": "grove.mp4", "poster": "grove.webp", "alt": "Faye dodges and leaps with her sword in a sunlit forest clearing.", "source": "https://store.playstation.com/en-us/concept/10009461" }
+    ]
+  }
+]

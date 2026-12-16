@@ -1,0 +1,185 @@
+.ch-colophon,
+.ch-footer {
+  padding-inline: max(var(--ch-gutter), calc((100% - 103rem) / 2));
+  background: #eeefed;
+  color: #191a1c;
+}
+
+.ch-colophon {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 0.85fr);
+  align-items: start;
+  column-gap: clamp(3rem, 8.5vw, 11.5rem);
+  row-gap: clamp(2.5rem, 5vw, 5.5rem);
+  padding-block: clamp(3.2rem, 8vw, 9rem) clamp(2.8rem, 6.75vw, 7.8rem);
+}
+
+.ch-colophon-story,
+.ch-colophon-credits,
+.ch-next-copy {
+  min-width: 0;
+}
+
+.ch-colophon .ch-line {
+  max-width: 22ch;
+  font: 400 clamp(2.15rem, 4.1vw, 4.6rem) / 1.07 var(--serif);
+  letter-spacing: -0.03em;
+  text-wrap: pretty;
+}
+
+.ch-notes {
+  margin-top: clamp(1.5rem, 2.5vw, 2.5rem);
+}
+
+.ch-notes-label,
+.ch-credit-list dt,
+.ch-setting dt,
+.ch-next-copy > span {
+  color: var(--ch-muted);
+  font: 530 0.85rem / 1.42 var(--sans);
+}
+
+.ch-written {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 64ch;
+  padding-top: 0.5rem;
+}
+
+.ch-written h2 {
+  font: 400 clamp(1.7rem, 2.55vw, 2.85rem) / 1.1 var(--serif);
+  letter-spacing: -0.025em;
+}
+
+.ch-written p,
+.ch-personal-note p {
+  font: 470 1rem / 1.7 var(--sans);
+  text-wrap: pretty;
+}
+
+.ch-colophon .ch-setting {
+  margin-top: 0.25rem;
+}
+
+.ch-setting > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.65rem;
+}
+
+.ch-setting dd {
+  font: 520 0.92rem / 1.5 var(--sans);
+}
+
+.ch-colophon-credits h2,
+.ch-personal-notes h2 {
+  font: 560 clamp(1.12rem, 1.38vw, 1.55rem) / 1.25 var(--sans);
+  letter-spacing: -0.04em;
+}
+
+.ch-colophon .ch-credit-list {
+  margin-top: clamp(0.85rem, 1.25vw, 1.35rem);
+}
+
+.ch-credit-list > div {
+  display: grid;
+  grid-template-columns: minmax(6.9rem, 0.68fr) minmax(0, 1.32fr);
+  align-items: baseline;
+  gap: clamp(0.65rem, 1.1vw, 1.45rem);
+  border-top: 1px solid var(--ch-rule);
+  padding-block: 0.65rem;
+}
+
+.ch-credit-list dt {
+  font-size: 0.83rem;
+}
+
+.ch-credit-list dd {
+  font: 530 0.95rem / 1.42 var(--sans);
+  overflow-wrap: anywhere;
+}
+
+.ch-credit-list a:is(:hover, :focus-visible),
+.ch-next:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.19em;
+}
+
+.ch-credit-list a {
+  text-decoration-color: #93968f;
+}
+.ch-credit-list a::after {
+  content: '↗' / '';
+  margin-left: 0.22em;
+  font: 500 0.76em/1 var(--sans);
+  color: var(--ch-muted);
+}
+
+.ch-personal-notes {
+  display: grid;
+  gap: .7rem;
+  max-width: 60ch;
+  margin-block: 1rem;
+}
+.ch-personal-note {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.ch-footer {
+  padding-bottom: clamp(2rem, 4.5vw, 5rem);
+}
+
+.ch-next {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.3vw, 2.8rem);
+  border-top: 1px solid var(--ch-rule);
+  padding-block-start: clamp(1.3rem, 2.8vw, 3.2rem);
+  color: inherit;
+  text-decoration: none;
+}
+
+.ch-next-preview {
+  flex: 0 0 auto;
+  width: clamp(4.5rem, 8.5vw, 10rem);
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.ch-next-copy > span,
+.ch-next-copy strong {
+  display: block;
+}
+
+.ch-next-copy strong {
+  margin-top: 0.19rem;
+  font: 400 clamp(1.55rem, 2.9vw, 3.3rem) / 1.07 var(--serif);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.ch-next-copy strong:lang(zh-Hans) {
+  font-family: 'Songti SC', 'Noto Serif CJK SC', serif;
+}
+
+@media (max-width: 46rem) {
+  .ch-colophon {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: clamp(2.4rem, 8vw, 4.5rem);
+    padding-block: clamp(2.7rem, 8.5vw, 4.8rem) clamp(2.7rem, 8vw, 4.25rem);
+  }
+  .ch-colophon .ch-line {
+    max-width: 24ch;
+  }
+  .ch-colophon-credits {
+    width: 100%;
+    max-width: 35rem;
+  }
+  .ch-credit-list > div {
+    grid-template-columns: minmax(6.9rem, 0.8fr) minmax(0, 1.2fr);
+  }
+}

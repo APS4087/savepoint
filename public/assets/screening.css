@@ -1,0 +1,132 @@
+/* The picture and the rolling credits occupy the same projection surface. */
+.screening {
+  --white: #faf9f2;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  color: var(--white);
+  background: transparent;
+  overflow: hidden;
+  isolation: isolate;
+}
+.screening::backdrop { background: transparent; }
+.screening :focus-visible { outline-color: var(--white); }
+.screening .sound-toggle, .ticket-back {
+  color: var(--white);
+  text-shadow: 0 1px 5px #1118;
+  filter: drop-shadow(0 1px 3px #0005);
+}
+.screening[data-paper] :is(.ticket-back,.sound-toggle) {
+  color: var(--ink);
+  text-shadow: none;
+  filter: none;
+  outline-color: var(--ink);
+}
+.screening[data-moving] :is(.ticket-back,.sound-toggle) { opacity: 0; pointer-events: none; }
+.screening:not([data-moving]) :is(.ticket-back,.sound-toggle) { transition: opacity .32s ease; }
+.ticket-back {
+  position: absolute;
+  z-index: 3;
+  top: var(--top-edge);
+  left: var(--shelf-edge);
+}
+.projection, .projection-gate, .projection-gate > *, .projection-gate::after, .screen-scroll {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.projection { pointer-events: none; overflow: hidden; }
+.projection-gate { background: #11110f; overflow: hidden; }
+.projection-gate > * { object-fit: cover; }
+.feature-art { max-width: none; transform-origin: top left; }
+[data-film="predestination"] .feature-art { object-position: 50% 0%; }
+.projection[data-film="arrival"] .feature-clip { object-position: 37% 50%; }
+[data-film="dark"] .feature-art { object-position: 62% 50%; }
+.feature-clip { opacity: var(--progress,0); }
+.projection-gate::after {
+  content: '';
+  background: linear-gradient(#03030375,transparent 20%,transparent 43%,#070605a6);
+  transition: opacity .42s;
+}
+.screening[data-moving] .projection-gate::after { opacity: .25; }
+.screen-scroll {
+  overscroll-behavior: contain;
+  overflow: auto;
+  scrollbar-width: none;
+  isolation: isolate;
+}
+.screen-scroll::-webkit-scrollbar { display: none; }
+.screen-scroll section {
+  min-height: 100%;
+  position: relative;
+  display: grid;
+  align-content: end;
+  gap: 1.6rem;
+  padding: calc(var(--top-edge) + 54px) var(--shelf-edge) var(--bottom-edge);
+}
+.screen-title {
+  grid-template-columns: 1fr auto;
+  align-items: end;
+}
+.edition { display: block; font: 570 clamp(.76rem,1vw,1.22rem)/1.5 var(--sans); letter-spacing: .01em; }
+.edition i { margin-inline: .48em; }
+.screen-title h2 {
+  margin: .08em 0 0 -.025em;
+  font: 400 min(14vw,22svh)/.95 var(--serif);
+  letter-spacing: -.045em;
+}
+.to-credits { margin-bottom: .6em; }
+.to-credits svg { rotate: -90deg; }
+.to-credits:hover svg { translate: 0 .28em; }
+.screen-credits {
+  background: linear-gradient(transparent,#100e0c08 27%,#100e0c77 97%);
+  grid-template-columns: 1.25fr 1fr auto;
+  align-items: end;
+}
+.synopsis { max-width: 39vw; }
+.synopsis p {
+  font: 400 clamp(1.76rem,3.1vw,4.5rem)/1.08 var(--serif);
+  letter-spacing: -.02em;
+  margin-top: .45em;
+  text-wrap: pretty;
+}
+.screen-credits dl {
+  margin: 0;
+  display: grid;
+  gap: .7em;
+  font-size: clamp(.79rem,1vw,1.13rem);
+  font-weight: 550;
+}
+.screen-credits dl div { display: grid; grid-template-columns: 6.5em 1fr; }
+.screen-credits dt { color: #f2f1e8bf; }
+.screen-credits dd { margin: 0; text-wrap: pretty; }
+.next-print {
+  margin-bottom: -.6rem;
+  justify-self: end;
+  white-space: nowrap;
+}
+.next-print svg { rotate: -90deg; }
+.next-print small { font: inherit; color: #faf9f2b5; }
+.next-print:hover svg { translate: 0 .24em; }
+@media (max-width: 850px) and (orientation: portrait), (max-aspect-ratio: 4/5) {
+  .screen-title, .screen-credits { grid-template-columns: 1fr; justify-items: start; }
+  .screen-title h2 { font-size: min(18vw,14svh); }
+  .screen-credits { background: linear-gradient(transparent,#09090868 37%,#090908ab); }
+  .synopsis { max-width: 100%; }
+  .synopsis p { font-size: clamp(1.5rem,min(8.7vw,4.5svh),3.2rem); }
+  .screen-credits dl { font-size: .84rem; gap: .52em; }
+  .screen-credits dl div { grid-template-columns: 6.1em 1fr; }
+  .to-credits { margin-bottom: 0; }
+  .next-print { justify-self: end; }
+}
+@media (max-height: 510px) and (orientation: landscape) {
+  .screen-credits { grid-template-columns: 1fr 1fr; gap: .7em; }
+  .synopsis p { font-size: clamp(1.25rem,3.1vw,1.65rem); }
+  .screen-credits dl { font-size: .74rem; gap: .38em; }
+  .next-print { grid-column: 2; justify-self: end; }
+}

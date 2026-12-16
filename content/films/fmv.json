@@ -1,0 +1,21 @@
+{
+  "source": "https://store.steampowered.com/app/3185890/",
+  "credit": "想象颗粒",
+  "scenes": [
+    {
+      "alt": "A boxer in red gloves steps out of the surf and raises her guard toward the camera.",
+      "position": "50% 47%",
+      "portrait": "50% 48%"
+    },
+    {
+      "alt": "A woman in a black blazer leans toward the camera in a violet-lit room.",
+      "position": "49% 43%",
+      "portrait": "50% 46%"
+    },
+    {
+      "alt": "A woman in a denim shirt speaks beside a waterfront lit by reflections from the city.",
+      "position": "52% 45%",
+      "portrait": "52% 48%"
+    }
+  ]
+}

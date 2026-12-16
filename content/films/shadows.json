@@ -1,0 +1,21 @@
+{
+  "source": "https://store.steampowered.com/app/3159330/",
+  "credit": "Ubisoft Québec / Ubisoft",
+  "scenes": [
+    {
+      "alt": "Naoe moves through tall golden grass beneath flowering cherry trees.",
+      "position": "52% 50%",
+      "portrait": "30% 50%"
+    },
+    {
+      "alt": "Two swordsmen face each other in a misty grove of bare trees.",
+      "position": "48% 48%",
+      "portrait": "50% 50%"
+    },
+    {
+      "alt": "A bearded man speaks as a fire flickers behind his shoulder.",
+      "position": "62% 45%",
+      "portrait": "68% 48%"
+    }
+  ]
+}

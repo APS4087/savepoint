@@ -1,0 +1,74 @@
+@font-face {
+  font-family: 'Barlow Condensed'; src: url(fonts/barlow-condensed.woff2) format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+/* The two sizes share one mold. All of its measurements follow the object's width. */
+.tray-object {
+  display: block;
+  container-type: inline-size;
+}
+.game-tray {
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
+  gap: 5.1cqw;
+  width: 100%;
+  margin: 0;
+  padding: 6cqw 5.7cqw 7.65cqw;
+  list-style: none;
+  border: max(1px, .6cqw) solid #595b54;
+  border-radius: 5.3cqw;
+  background: url(grain.png), linear-gradient(145deg, #44463e, #2d2f2a 54%, #383a32);
+  box-shadow: inset 0 .15cqw .3cqw #989b8b, inset 0 0 0 .6cqw #393b33,
+    .15cqw .6cqw 0 #272921, .3cqw 1.05cqw 0 #30322b,
+    .6cqw 1.95cqw 1.8cqw #20211824, 1.5cqw 3.45cqw 4.5cqw #20211824;
+  transform: perspective(215cqw) rotateX(16deg) rotateZ(-4deg);
+}
+.game-tray::after {
+  content: ''; position: absolute; left: 43%; right: 43%; bottom: 3.2%; height: max(1px, .6cqw);
+  border-radius: .6cqw; background: #21231e; box-shadow: 0 .15cqw #56594d;
+}
+.tray-well {
+  position: relative; min-width: 0; padding: 1.35cqw; border-radius: 2.1cqw;
+  background: #252721;
+  box-shadow: inset .15cqw .45cqw .9cqw #10120e, inset 0 0 0 max(.45px, .15cqw) #151711,
+    0 max(.45px, .15cqw) #626459;
+}
+.tray-slot, .tray-cartridge { display: block; position: relative; width: 100%; aspect-ratio: .77; }
+.upcoming-room .tray-slot:focus-visible { outline: 2px solid #f1e9ce; outline-offset: 3px; }
+.tray-cartridge { --face: 1; filter: drop-shadow(.15cqw .3cqw .15cqw #14160e88); }
+.tray-cartridge .card-label {
+  container-type: inline-size;
+  box-shadow: 0 0 0 .18cqw #19191a, 0 0 0 .36cqw #535555;
+}
+.cover-billing {
+  position: absolute; inset: auto 0 0; display: grid; justify-items: center; padding: 14% 4% 6%;
+  color: #f5f0dc; background: linear-gradient(transparent, #101019dd); text-align: center;
+}
+.cover-billing strong { font: 400 16cqw/.88 var(--serif); letter-spacing: -.065em; white-space: nowrap; }
+.cover-billing small { margin-top: 3%; font: 650 5.15cqw/1.1 var(--sans); letter-spacing: .045em; text-transform: uppercase; }
+.card-label:is([data-cover='resident-evil-veronica'],[data-cover='god-of-war-laufey']) .cover-billing strong {
+  white-space:normal; text-wrap:balance; font-size:15.4cqw; line-height:.94;
+}
+.card-label[data-cover='resident-evil-veronica'] .cover-billing strong {
+  font-family:'Barlow Condensed',var(--sans); font-weight:700; text-transform:uppercase; letter-spacing:-.025em;
+}
+.game-tray.tray-expanded {
+  gap:2.1cqw; padding:3.25cqw 3.1cqw 4.2cqw; border-width:max(1px,.34cqw); border-radius:3.25cqw;
+  box-shadow:inset 0 .13cqw .22cqw #989b8b,inset 0 0 0 .32cqw #393b33,
+    .1cqw .43cqw 0 #272921,.22cqw .7cqw 0 #30322b,.46cqw 1.25cqw 1.4cqw #20211824,1cqw 2.4cqw 3.6cqw #20211824;
+}
+.tray-expanded .tray-well { padding:.67cqw; border-radius:1.07cqw; }
+.tray-expanded::after { bottom:3.8%; height:max(1px,.3cqw); }
+@media (max-width:640px) and (orientation:portrait) {
+  .game-tray[data-columns='4'] { grid-template-columns:repeat(2,minmax(0,1fr)); gap:3.5cqw; padding:4.7cqw 4.25cqw 5.5cqw; border-radius:4.2cqw; }
+  .game-tray[data-columns='4'] .tray-well { padding:1.15cqw; border-radius:1.7cqw; }
+  .game-tray[data-columns='4']::after { bottom:1.8%; }
+  .drawer-window:has([data-columns='4']) { grid-template-rows:minmax(0,1fr); height:clamp(2.65rem,7svh,3.65rem); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tray-slot .tray-cartridge { transition: transform .33s cubic-bezier(.2, .72, .2, 1); }
+  .tray-slot:hover .tray-cartridge, .tray-slot:focus-visible .tray-cartridge { transform: translateY(-9%) rotate(-3deg); }
+}

@@ -1,0 +1,21 @@
+{
+  "source": "https://press.plaion.com/en-EN/Kingdom-Come-Deliverance",
+  "credit": "Warhorse Studios / Deep Silver",
+  "scenes": [
+    {
+      "alt": "The view glides over a wooded valley toward a hilltop town beneath banks of sunlit cloud.",
+      "position": "52% 50%",
+      "portrait": "55% 48%"
+    },
+    {
+      "alt": "A bearded man in striped sleeves turns from a leaded-glass window in a candlelit stone room.",
+      "position": "50% 50%",
+      "portrait": "50% 50%"
+    },
+    {
+      "alt": "Seen from below, an armored man draws a long sword against the pale sky and treetops.",
+      "position": "52% 50%",
+      "portrait": "58% 48%"
+    }
+  ]
+}
