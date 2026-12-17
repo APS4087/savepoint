@@ -8,7 +8,7 @@ The entrance is the lobby at `/`. A person opens Games or Movies & Series. Music
 - `entrance-movies` opens Movies & Series.
 - `entrance-music` shows Music as unavailable.
 - `entrance-keys` moves focus with the arrow keys and opens the focused choice with Enter.
-- `entrance-bookmark` sends an old shelf bookmark to that cartridge.
+- `entrance-bookmark` sends an old shelf hash to `/games/` with that hash. The shelf may forward it again.
 
 ## How to get to it (user POV)
 
@@ -36,4 +36,8 @@ Preconditions:
 - ArrowRight on a fresh lobby focuses Games. It does not focus Movies & Series until the next ArrowRight.
 - Arrow keys and Enter are real input. They can start audio before anyone chooses Sound. A sound check needs a fresh profile and no earlier key or click.
 - Shelf bookmarks that move to `/games/` are `#shelf`, `#shelf-<slug>`, `#index`, `#about`, `#moment-<slug>`, `#reel-<slug>`, `#top-five`, `#honorable-mentions`, and `#looking-forward`. Any other hash stays on the entrance.
+- The shelf sends `#looking-forward` to `/upcoming/`.
+- A `#reel-<slug>` hash opens that reel. `#reel-the-witcher-4` opens `/upcoming/#reel-the-witcher-4` on the dialog `The Witcher 4`.
+- A `#moment-<slug>` hash opens that chapter on its captures. `#moment-expedition-33` opens `/games/expedition-33/#captures`. Wait for `Captured by Bill`.
+- A `#shelf-<slug>` hash for a game that is not in the top ten opens that chapter. `#shelf-sekiro` opens `/games/sekiro/` on the heading `Sekiro: Shadows Die Twice`. `#shelf-pragmata` stays at `/games/#shelf-pragmata`.
 - Wait for the destination control. `open` and `press` can return before the address bar catches up.
