@@ -38,5 +38,6 @@ Preconditions:
 - Inactive tickets are not the Open button. Step or filter until the title you want is the Open button.
 - The browse buttons loop. Previous from the first ticket selects the last ticket in the current filter.
 - The filter query is `movie` or `series`, while the buttons read `Movies` and `Series`.
+- All keeps the centered ticket and clears the filter. From Dark, All stays on `Open Dark, Series` at `#ticket-dark`. The All step in this file reaches Interstellar because the Movies step left Interstellar centered.
 - A fresh visit with motion enabled hides the deck during the deal. Reduced motion skips that deal. On a new visit, a `show` query, a `#ticket-` hash, and a `#watch-` link also skip it.
 - Choose Tickets or press Escape to leave a screening. The dialog heading is the title.
