@@ -51,7 +51,7 @@ Doctor also prints `browser up` or `browser down`. A down browser is not a failu
 
 ## Drive
 
-Start Chrome after doctor passes. The profile is empty and lives in the scratch directory. Reduced motion is on, so the shelf boot and the ticket deal are skipped. Pass `--motion` to keep those intros. A second start with a different motion or video setting fails until `browser stop`.
+Start Chrome after doctor passes. The profile is empty and lives in the scratch directory. The first page is blank. Open a path before a click. Reduced motion is on, so the shelf boot and the ticket deal are skipped. Pass `--motion` to keep those intros. A second start with a different motion or video setting fails until `browser stop`.
 
 ```
 node .cursor/skills/verify-savepoint/scripts/control-savepoint.mjs browser start --video artifacts/verify-savepoint/game-shelf

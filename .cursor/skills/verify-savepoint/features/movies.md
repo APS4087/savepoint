@@ -23,7 +23,7 @@ Preconditions:
 - Doctor reports the entrance URL for this run.
 - Chrome uses the default reduced motion. With `--motion`, a fresh `/movies/` can hide the tickets for a few seconds. Wait for the ticket button.
 
-- **Open the loop.** From `/`, choose Movies & Series. Run `browser click --role link --name "Movies & Series"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The heading `Movies & Series` is visible. The All button's `aria-pressed` is `true`.
+- **Open the loop.** Open `/`, then choose Movies & Series. Run `browser open /`, `browser click --role link --name "Movies & Series"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The heading `Movies & Series` is visible. The All button's `aria-pressed` is `true`.
 - **Series.** Choose Series. Run `browser click --role button --name "Series"`, then `browser wait --role button --name "Open Silo, Series"`. The URL contains `?show=series#ticket-silo`. The Series button's `aria-pressed` is `true`.
 - **Movies.** Choose Movies. Run `browser click --role button --name "Movies"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The URL contains `?show=movie#ticket-interstellar`.
 - **All.** Choose All. Run `browser click --role button --name "All"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The URL contains `#ticket-interstellar` and has no `show` query.
@@ -38,5 +38,6 @@ Preconditions:
 - Inactive tickets are not the Open button. Step or filter until the title you want is the Open button.
 - The browse buttons loop. Previous from the first ticket selects the last ticket in the current filter.
 - The filter query is `movie` or `series`, while the buttons read `Movies` and `Series`.
-- A fresh visit with motion enabled hides the deck during the deal. Reduced motion, a `show` query, and a direct `#watch-` link skip that deal.
+- All keeps the centered ticket and clears the filter. From Dark, All stays on `Open Dark, Series` at `#ticket-dark`. The All step in this file reaches Interstellar because the Movies step left Interstellar centered.
+- A fresh visit with motion enabled hides the deck during the deal. Reduced motion skips that deal. On a new visit, a `show` query, a `#ticket-` hash, and a `#watch-` link also skip it.
 - Choose Tickets or press Escape to leave a screening. The dialog heading is the title.
