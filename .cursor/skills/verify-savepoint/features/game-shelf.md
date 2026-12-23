@@ -26,7 +26,7 @@ Preconditions:
 - Chrome uses the default reduced motion. With `--motion`, still wait for the names below. The shelf can take a few seconds to finish its boot.
 - Clair Obscur: Expedition 33 is the first slug in `content/favorites.json`.
 
-- **Open the shelf.** From `/`, choose Games. Run `browser click --role link --name "Games"`, then `browser wait --role link --name "Open Clair Obscur: Expedition 33 chapter"`. The URL ends with `/games/`.
+- **Open the shelf.** Open `/`, then choose Games. Run `browser open /`, `browser click --role link --name "Games"`, then `browser wait --role link --name "Open Clair Obscur: Expedition 33 chapter"`. The URL ends with `/games/`.
 - **Open the chapter.** Choose that link. Run `browser click --role link --name "Open Clair Obscur: Expedition 33 chapter"`, then `browser wait --role heading --name "Clair Obscur: Expedition 33"`. The URL ends with `/games/expedition-33/`.
 - **Return.** Choose Shelf. Run `browser click --role link --name "Shelf"`, then `browser wait --role link --name "Open Clair Obscur: Expedition 33 chapter"`. The URL contains `/games/#shelf-expedition-33`.
 - **Next cartridge.** Choose Next cartridge. Run `browser click --role button --name "Next cartridge"`, then `browser wait --role link --name "Open Grand Theft Auto VI chapter"`. The URL hash is `#shelf-grand-theft-auto-vi`.
@@ -40,7 +40,7 @@ Preconditions:
 
 - The drawn cartridges are hidden from assistive tech. Use the caption link or the index.
 - Only the current caption link is exposed. After Next cartridge, the previous game's link is gone.
-- The index row's name is the title, a space, and the platform. Expedition 33 is `Clair Obscur: Expedition 33 Steam`. Grand Theft Auto VI is `Grand Theft Auto VI Xbox Series S`.
+- The index row's name is the shelf label, a space, and the platform. An edition is not part of that name. Expedition 33 is `Clair Obscur: Expedition 33 Steam`. Grand Theft Auto VI is `Grand Theft Auto VI Xbox Series S`. Ghost of Tsushima is `Ghost of Tsushima Steam`.
 - Opening a chapter or the index does not always load a new document. Wait for the heading or the dialog.
 - Reduced motion updates the caption during the click. Without it, wait for the new link instead of the URL printed by the click.
 - Do not retarget these names when the front favorite changes. Report the mismatch.

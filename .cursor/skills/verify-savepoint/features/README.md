@@ -11,6 +11,7 @@ This directory is the maintained source for the user-facing behavior of Savepoin
 - Set `SAVEPOINT_PORT` to a free port. Use `4188` unless that port is taken. Leave port `4177` for a human preview.
 - Run `control-savepoint launch`, then `control-savepoint doctor`.
 - Start Chrome with `control-savepoint browser start`. The profile is empty. Reduced motion is on unless you pass `--motion`.
+- Open `/` before a lobby click. Chrome starts on a blank page.
 - Drive only the server this run started.
 
 The tool is invoked as `node .cursor/skills/verify-savepoint/scripts/control-savepoint.mjs`.
