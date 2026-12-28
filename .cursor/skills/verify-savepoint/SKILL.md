@@ -11,7 +11,7 @@ Read [features/README.md](features/README.md) before a journey, then follow that
 
 ## Launch
 
-Node.js 22 or later and Google Chrome are required. From the repository root, install the tool once.
+Node.js 22 or later and Google Chrome are required. Put `lsof` and `ps` on `PATH` for the server checks. From the repository root, install the tool once.
 
 ```
 PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --prefix .cursor/skills/verify-savepoint
@@ -51,7 +51,7 @@ Doctor also prints `browser up` or `browser down`. A down browser is not a failu
 
 ## Drive
 
-Start Chrome after doctor passes. The profile is empty and lives in the scratch directory. Reduced motion is on, so the shelf boot and the ticket deal are skipped. Pass `--motion` to keep those intros. A second start with a different motion or video setting fails until `browser stop`.
+Start Chrome after doctor passes. The profile lives in `$SAVEPOINT_VERIFY_DIR/profile`. It is empty on the first start after cleanup. `browser stop` keeps it, including the saved Sound choice. Chrome starts at `about:blank`, so run `browser open /` to reach the lobby. Reduced motion is on, so the shelf boot and the ticket deal are skipped. Pass `--motion` to keep those intros. A second start with a different motion or video setting fails until `browser stop`.
 
 ```
 node .cursor/skills/verify-savepoint/scripts/control-savepoint.mjs browser start --video artifacts/verify-savepoint/game-shelf

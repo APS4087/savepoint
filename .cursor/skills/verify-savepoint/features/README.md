@@ -4,13 +4,13 @@ This directory is the maintained source for the user-facing behavior of Savepoin
 
 ## Baseline preconditions
 
-- Node.js 22 or later, and Google Chrome on `PATH`.
+- Install Node.js 22 or later and Google Chrome. Put `lsof` and `ps` on `PATH` for the server checks.
 - Install the tool once with `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --prefix .cursor/skills/verify-savepoint`.
 - For a video, also run `.cursor/skills/verify-savepoint/node_modules/.bin/playwright install ffmpeg`. Screenshots do not need it.
 - Set `SAVEPOINT_VERIFY_DIR` to an absolute directory outside the repository, such as `/tmp/savepoint-verify-$$`.
 - Set `SAVEPOINT_PORT` to a free port. Use `4188` unless that port is taken. Leave port `4177` for a human preview.
 - Run `control-savepoint launch`, then `control-savepoint doctor`.
-- Start Chrome with `control-savepoint browser start`. The profile is empty. Reduced motion is on unless you pass `--motion`.
+- Start Chrome with `control-savepoint browser start`. The profile is empty on the first start after cleanup. Run `browser open /` before a lobby action. Reduced motion is on unless you pass `--motion`.
 - Drive only the server this run started.
 
 The tool is invoked as `node .cursor/skills/verify-savepoint/scripts/control-savepoint.mjs`.
