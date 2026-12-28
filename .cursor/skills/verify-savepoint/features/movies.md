@@ -23,12 +23,12 @@ Preconditions:
 - Doctor reports the entrance URL for this run.
 - Chrome uses the default reduced motion. With `--motion`, a fresh `/movies/` can hide the tickets for a few seconds. Wait for the ticket button.
 
-- **Open the loop.** From `/`, choose Movies & Series. Run `browser click --role link --name "Movies & Series"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The heading `Movies & Series` is visible. The All button's `aria-pressed` is `true`.
+- **Open the loop.** Open `/`. Run `browser open /`, `browser click --role link --name "Movies & Series"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The heading `Movies & Series` is visible. The All button's `aria-pressed` is `true`.
 - **Series.** Choose Series. Run `browser click --role button --name "Series"`, then `browser wait --role button --name "Open Silo, Series"`. The URL contains `?show=series#ticket-silo`. The Series button's `aria-pressed` is `true`.
 - **Movies.** Choose Movies. Run `browser click --role button --name "Movies"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The URL contains `?show=movie#ticket-interstellar`.
 - **All.** Choose All. Run `browser click --role button --name "All"`, then `browser wait --role button --name "Open Interstellar, Movie"`. The URL contains `#ticket-interstellar` and has no `show` query.
 - **Browse.** From All on Interstellar, choose Previous ticket. Run `browser click --role button --name "Previous ticket"`, then `browser wait --role button --name "Open Dark, Series"`. The list wraps to Dark. Choose Next ticket and wait for `Open Interstellar, Movie`. The list wraps forward. On the Series filter, Next ticket from Silo waits for `Open Dark, Series`.
-- **Screening.** Choose the centered ticket. Run `browser click --role button --name "Open Interstellar, Movie"`, then `browser wait --role heading --name "Interstellar"` and `browser wait --role button --name "Tickets"`. The URL contains `#watch-interstellar`. Choose Tickets. The button `Open Interstellar, Movie` is visible and the URL contains `#ticket-interstellar`. Escape does the same close.
+- **Screening.** If you ended Browse on Dark in Series, run `browser click --role button --name "All"`, then `browser click --role button --name "Next ticket"`. Wait for `Open Interstellar, Movie`. Choose the centered ticket. Run `browser click --role button --name "Open Interstellar, Movie"`, then `browser wait --role heading --name "Interstellar"` and `browser wait --role button --name "Tickets"`. The URL contains `#watch-interstellar`. Choose Tickets. The button `Open Interstellar, Movie` is visible and the URL contains `#ticket-interstellar`. Escape does the same close.
 - **Direct link.** Open `/movies/?show=series#watch-dark`. Run `browser open "/movies/?show=series#watch-dark"`, then `browser wait --role heading --name "Dark"` and `browser wait --role button --name "Tickets"`.
 - **Proof.** Save the ticket loop and an open screening. Run `browser screenshot --path artifacts/verify-savepoint/movies/tickets.png` and `browser screenshot --path artifacts/verify-savepoint/movies/screening.png`, plus a snapshot of the screening. The ticket shot shows Movies & Series and a ticket. The screening shot shows the opened title and Tickets.
 
@@ -38,5 +38,7 @@ Preconditions:
 - Inactive tickets are not the Open button. Step or filter until the title you want is the Open button.
 - The browse buttons loop. Previous from the first ticket selects the last ticket in the current filter.
 - The filter query is `movie` or `series`, while the buttons read `Movies` and `Series`.
-- A fresh visit with motion enabled hides the deck during the deal. Reduced motion, a `show` query, and a direct `#watch-` link skip that deal.
+- All clears the filter and keeps the centered ticket. After Series, Next ticket, and All, expect `Open Dark, Series` at `/movies/#ticket-dark`.
+- With motion enabled, a fresh visit to `/movies/` hides the tickets during the deal. Reduced motion and direct `#watch-` links skip it.
+- With motion enabled, a `#ticket-` link or a `show` query without a hash skips the deal on a new visit, but reloading that URL deals the tickets. Browsing adds a `#ticket-` hash, so a reload after browsing also deals the tickets. `control-savepoint` has no reload command. `browser open`, F5 and Control+r don’t reload the page in this headless session. To check the deal, call `page.reload()` in a separate Playwright script with motion enabled.
 - Choose Tickets or press Escape to leave a screening. The dialog heading is the title.
