@@ -47,5 +47,5 @@ Each feature file starts with an H1 and one paragraph. It then uses these four H
 - [Entrance](entrance.md) covers Games, Movies & Series, the unavailable Music choice, arrow keys, and old shelf bookmarks.
 - [Game shelf](game-shelf.md) covers the ten cartridges, the index, the current chapter, and the Upcoming tray.
 - [Game chapter](game-chapter.md) covers the open chapter, Story notes, the return to the shelf, and the next game.
-- [Movies and series](movies.md) covers filters, ticket browsing, a screening, and a direct link.
+- [Movies and series](movies.md) covers filters, ticket browsing, a screening, continuing to the next title, and a direct link.
 - [Sound](sound.md) covers the corner control, turning sound on and off, and the saved choice.
