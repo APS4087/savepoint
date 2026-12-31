@@ -5,6 +5,7 @@ A chapter shows the game's scenes, Story notes, a Shelf link, and a Next game li
 ## Sub-features
 
 - `chapter-open` shows the game title.
+- `chapter-skip` lets keyboard users skip the opening scenes to reach captures or notes and credits.
 - `chapter-notes` shows Story notes after the scenes and any captures.
 - `chapter-shelf` returns to that game's cartridge from a Top 10 chapter. Other chapters return to the first cartridge.
 - `chapter-next` follows shelf order for Top 10 games, wrapping from tenth to first. Other chapters follow `content/journal.json` order, skipping Top 10 games. The last wraps to the first shelf game.
@@ -25,6 +26,7 @@ Preconditions:
 - Sekiro: Shadows Die Twice (`sekiro`) and 我打不过漂亮的她们 (`fmv`) are outside the Top 10. In `content/journal.json`, `fmv` follows `sekiro` after skipping favorites.
 
 - **Direct open.** Open the chapter. Run `browser open /games/expedition-33/`, then `browser wait --role heading --name "Clair Obscur: Expedition 33"`. The URL ends with `/games/expedition-33/`.
+- **Skip the scenes.** After Direct open, run `browser press --key Tab` and `browser focus`. Expect `link Skip to Bill’s captures`. Run `browser press --key Enter`, then `browser url`. The URL ends with `/games/expedition-33/#captures`. Run `browser open /games/sekiro/` and repeat the commands. Expect `link Skip to notes and credits` and a URL ending in `/games/sekiro/#story`. Return to Expedition 33 with `browser open /games/expedition-33/`, then `browser wait --role heading --name "Clair Obscur: Expedition 33"`.
 - **Story notes.** Scroll to the notes. Run `browser scroll --text "Story notes"`, then `browser wait --role region --name "Story notes"`. The region contains the heading `Gustave and Sophie`.
 - **Shelf.** Choose Shelf. Run `browser click --role link --name "Shelf"`, then `browser wait --role link --name "Open Clair Obscur: Expedition 33 chapter"`. The URL contains `/games/#shelf-expedition-33`.
 - **Next game.** Open the chapter again and choose the next game. Run `browser open /games/expedition-33/`, then `browser wait --role heading --name "Clair Obscur: Expedition 33"`. Run `browser click --role link --name "Next game Grand Theft Auto VI"`, then `browser wait --role heading --name "Grand Theft Auto VI"`. The URL ends with `/games/grand-theft-auto-vi/`.
