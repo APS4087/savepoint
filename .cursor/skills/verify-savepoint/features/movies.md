@@ -8,6 +8,7 @@ Movies & Series is a loop of tickets. A person filters the loop, moves between t
 - `movies-filter` limits the loop to movies, series, or all.
 - `movies-browse` moves to the next and previous ticket, including the wrap.
 - `movies-screening` opens the centered ticket and closes it.
+- `movies-scenes` jumps to selected scenes and steps through them with the arrow keys.
 - `movies-continue` opens the next title in the current filter from the screening credits.
 - `movies-direct` opens a screening from a URL.
 
@@ -16,6 +17,7 @@ Movies & Series is a loop of tickets. A person filters the loop, moves between t
 - Choose Movies & Series on the entrance.
 - Open `/movies/`.
 - Open a direct screening, such as `/movies/?show=series#watch-dark`.
+- Choose Scenes on a screening’s title screen.
 - Choose Next in a screening's credits.
 
 ## Driving it with control-savepoint
@@ -32,6 +34,7 @@ Preconditions:
 - **Browse.** From All on Interstellar, choose Previous ticket. Run `browser click --role button --name "Previous ticket"`, then `browser wait --role button --name "Open Dark, Series"`. The list wraps to Dark. Choose Next ticket and wait for `Open Interstellar, Movie`. The list wraps forward. On the Series filter, Next ticket from Silo waits for `Open Dark, Series`.
 - **Screening.** If you ended Browse on Dark in Series, run `browser click --role button --name "All"`, then `browser click --role button --name "Next ticket"`. Wait for `Open Interstellar, Movie`. Choose the centered ticket. Run `browser click --role button --name "Open Interstellar, Movie"`, then `browser wait --role heading --name "Interstellar"` and `browser wait --role button --name "Tickets"`. The URL contains `#watch-interstellar`. Choose Tickets. The button `Open Interstellar, Movie` is visible and the URL contains `#ticket-interstellar`. Escape does the same close.
 - **Direct link.** Open `/movies/?show=series#watch-dark`. Run `browser open "/movies/?show=series#watch-dark"`, then `browser wait --role heading --name "Dark"` and `browser wait --role button --name "Tickets"`.
+- **Scenes.** From the direct link, run `browser click --role button --name "Scenes"`, then `browser wait --role group --name "Selected scenes"`. Run `browser press --key ArrowDown`, then `browser screenshot --path artifacts/verify-savepoint/movies/scene-2.png`. Neither the wait nor the accessibility snapshot identifies the current scene. The screenshot must show `02 / 03` and `The boy in yellow`. Run `browser press --key Home` to return to Dark’s title before choosing Credits.
 - **Continue from Dark.** From the direct link, run `browser click --role button --name "Credits"`, then `browser screenshot --path artifacts/verify-savepoint/movies/credits.png`. Run `browser click --role button --name "Continue to Silo"`, then `browser wait --role dialog --name "Silo"`. Run `browser url`. It ends with `?show=series#watch-silo`. Run `browser click --role button --name "Tickets"`, then `browser wait --role button --name "Open Silo, Series"`. Run `browser url`. It ends with `?show=series#ticket-silo`.
 - **Proof.** Save the ticket loop and an open screening. Run `browser screenshot --path artifacts/verify-savepoint/movies/tickets.png` and `browser screenshot --path artifacts/verify-savepoint/movies/screening.png`, plus a snapshot of the screening. The ticket shot shows Movies & Series and a ticket. The screening shot shows the opened title and Tickets.
 
